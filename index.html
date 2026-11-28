@@ -1,2005 +1,665 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yo Soy C.H.A.R.C.O. — Hernán Alejandro Venegas Lagos</title>
-  <meta name="description" content="Ingeniería de Vida: Salud, Mente y Libertad para el líder moderno. Hernán Alejandro Venegas Lagos — Yo Soy C.H.A.R.C.O." />
-  <!-- Open Graph -->
-  <meta property="og:title" content="Yo Soy C.H.A.R.C.O. — Hernán Alejandro Venegas Lagos" />
-  <meta property="og:description" content="Salud, Mente y Libertad para el líder moderno. Libros · Amway · Red de Socios — Plottier, Neuquén." />
-  <meta property="og:image" content="https://yosoycharco.com/assets/hernan-perfil.jpg" />
-  <meta property="og:url" content="https://yosoycharco.com" />
-  <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Yo Soy C.H.A.R.C.O. — Hernán Alejandro Venegas Lagos" />
-  <meta name="twitter:description" content="Salud, Mente y Libertad para el líder moderno. Libros · Amway · Red de Socios — Plottier, Neuquén." />
-  <meta name="twitter:image" content="https://yosoycharco.com/assets/hernan-perfil.jpg" />
-  <meta name="theme-color" content="#0B3D2E" />
-  <link rel="canonical" href="https://yosoycharco.com" />
-  <link rel="icon" type="image/png" href="assets/isotipo-charco-web.png" />
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Hernán Alejandro Venegas Lagos","jobTitle":"Mentor de Ingeniería de Vida","url":"https://yosoycharco.com","image":"https://yosoycharco.com/assets/hernan-perfil.jpg","sameAs":["https://www.instagram.com/hernanalejandrovenegaslagos"],"address":{"@type":"PostalAddress","addressLocality":"Plottier","addressRegion":"Neuquén","addressCountry":"AR"},"worksFor":{"@type":"Organization","name":"Yo Soy C.H.A.R.C.O."}}
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="image" href="assets/hernan-perfil.webp" fetchpriority="high" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yo Soy C.H.A.R.C.O. — Salud, mente y libertad · Plottier, Neuquén</title>
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://yosoycharco.com/">
+<meta property="og:url" content="https://yosoycharco.com/">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="icon" type="image/png" href="/assets/charco/isotipo-charco-web.png">
+<meta property="og:title" content="Yo Soy C.H.A.R.C.O. — Salud, mente y libertad">
+<meta property="og:description" content="Salud, mente y libertad para el líder moderno. Libros, bienestar y comunidad en Plottier, Neuquén.">
+<meta property="og:image" content="https://yosoycharco.com/assets/hernan-perfil.jpg">
+<meta name="description" content="Salud, Mente y Libertad para el líder moderno. Libros que despiertan, hábitos que sostienen y una comunidad que acompaña.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#0B3D2E; --verde2:#0e4d3a; --verde-hondo:#071e14;
+  --petroleo:#0F5C6E; --oro:#D4AF37; --oro-claro:#e8c84e;
+  --marfil:#F8F5EC; --marfil-soft:#e8e0cc;
+  --wa:#25D366;
+  --sombra:0 18px 50px rgba(0,0,0,.35);
+  --radio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section[id],header[id]{scroll-margin-top:96px}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--verde);color:var(--marfil);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.oro{color:var(--oro)}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);font-weight:700;margin-bottom:.8rem}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;padding:.95rem 1.7rem;border-radius:999px;cursor:pointer;border:none;transition:.25s transform,.25s box-shadow,.25s background}
+.btn:hover{transform:translateY(-2px)}
+.btn-oro{background:linear-gradient(135deg,var(--oro),var(--oro-claro));color:var(--verde-hondo);box-shadow:0 10px 30px rgba(212,175,55,.3)}
+.btn-ghost{background:transparent;border:1.5px solid rgba(248,245,236,.3);color:var(--marfil)}
+.btn-ghost:hover{border-color:var(--oro);color:var(--oro)}
+.btn-wa{background:var(--wa);color:#063a1b}
 
-  <style>
-    :root {
-      --verde: #0B3D2E;
-      --verde-mid: #0e4d3a;
-      --verde-light: #155c44;
-      --oro: #D4AF37;
-      --oro-light: #e8c84e;
-      --petroleo: #0F5C6E;
-      --marfil: #F8F5EC;
-      --marfil-dark: #e8e0cc;
-      --texto: #F8F5EC;
-      --texto-muted: rgba(248, 245, 236, 0.65);
-      --glow-oro: rgba(212, 175, 55, 0.25);
-    }
+/* ===== BANNER MAQUETA ===== */
+.flag{background:repeating-linear-gradient(45deg,#1b1b1b,#1b1b1b 14px,#222 14px,#222 28px);color:var(--oro-claro);text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.05em;padding:.55rem 1rem;position:sticky;top:0;z-index:999;border-bottom:1px solid rgba(212,175,55,.4)}
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+/* ===== NAV ===== */
+.nav{position:sticky;top:34px;z-index:998;backdrop-filter:blur(12px);background:rgba(7,30,20,.72);border-bottom:1px solid rgba(212,175,55,.14)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.nav img{height:40px}
+.nav-links{display:flex;gap:1.6rem;font-size:.86rem;font-weight:600}
+.nav-links a{opacity:.82;transition:.2s}.nav-links a:hover{opacity:1;color:var(--oro)}
+@media(max-width:820px){.nav-links{display:none}}
 
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+/* ===== HERO 3D: el logo se forma ===== */
+.hero3d{position:relative;height:calc(100svh - 98px);min-height:620px;overflow:hidden;background:#061a12}
+.hero3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-vignette{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(to top,rgba(3,12,8,.9) 0%,rgba(3,12,8,0) 38%),
+  radial-gradient(120% 90% at 50% 38%,transparent 48%,rgba(3,12,8,.75) 100%)}
+.hero-caption{position:absolute;left:0;right:0;bottom:clamp(4.5rem,15vh,8.5rem);text-align:center;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--oro);opacity:0;transform:translateY(10px);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1);pointer-events:none;padding:0 1rem}
+.hero-caption.on{opacity:1;transform:none}
+.hero-caption small{display:block;margin-top:.45rem;letter-spacing:.02em;text-transform:none;font-weight:500;font-size:clamp(1.05rem,2vw,1.35rem);color:var(--marfil);font-family:'Playfair Display',serif;font-style:italic}
+.hero-copy{position:absolute;left:0;right:0;bottom:clamp(1.4rem,5.5vh,3.4rem);text-align:center;padding:0 1rem;pointer-events:none}
+.hero-copy>*{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.hero-copy.show>*{opacity:1;transform:none;pointer-events:auto}
+.hero-copy.show>*:nth-child(2){transition-delay:.14s}
+.hero-copy.show>*:nth-child(3){transition-delay:.28s}
+.wordmark{margin:0;line-height:1;font-weight:400}
+.wordmark .ws{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:clamp(1.25rem,2.6vw,1.9rem);color:var(--marfil);margin-bottom:.15rem}
+.wordmark .wc{display:block;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(2.2rem,6vw,4.3rem);letter-spacing:.14em;padding-left:.14em;
+  background:linear-gradient(100deg,#9c7a22 0%,#D4AF37 32%,#fff3c4 50%,#D4AF37 68%,#9c7a22 100%);background-size:240% 100%;background-position:100% 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy.show .wc{animation:brillo 2s cubic-bezier(.16,1,.3,1) .25s both}
+@keyframes brillo{from{background-position:100% 0}to{background-position:0 0}}
+.hero-copy .tag{margin:.85rem auto 1.3rem;color:var(--marfil-soft);font-size:clamp(.98rem,1.6vw,1.12rem);max-width:40ch}
+.hero-cta{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.replay{position:absolute;right:1rem;bottom:1rem;background:rgba(7,30,20,.55);border:1px solid rgba(212,175,55,.3);color:var(--marfil-soft);font:600 .72rem Montserrat,sans-serif;letter-spacing:.04em;padding:.45rem .95rem;border-radius:999px;cursor:pointer;transition:border-color .2s,color .2s}
+.replay:hover{border-color:var(--oro);color:var(--oro)}
+.hero-fallback{display:none;position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:min(340px,72vw);border-radius:16px}
+.no-webgl .hero-fallback{display:block}.no-webgl .replay{display:none}
+@media(max-width:820px){.replay{bottom:auto;top:.8rem}}
+@media(prefers-reduced-motion:reduce){.hero-copy>*,.hero-caption{transition:none}.hero-copy.show .wc{animation:none;background-position:50% 0}}
 
-    body {
-      background: var(--verde);
-      color: var(--texto);
-      font-family: 'Montserrat', sans-serif;
-      overflow-x: hidden;
-    }
+/* ===== ECOSISTEMA EN UNA MIRADA ===== */
+.mirada{background:var(--verde-hondo);text-align:center}
+.mirada h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.6rem}
+.mirada .sub{color:var(--marfil-soft);max-width:52ch;margin:0 auto 3rem}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;text-align:left}
+.door{background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid rgba(212,175,55,.18);border-radius:var(--radio);padding:1.8rem 1.6rem;transition:.3s;position:relative;overflow:hidden}
+.door:hover{transform:translateY(-6px);border-color:var(--oro);box-shadow:var(--sombra)}
+.door .num{font-family:'Playfair Display';font-size:2.4rem;color:rgba(212,175,55,.35);line-height:1}
+.door h3{font-size:1.35rem;margin:.6rem 0 .5rem;color:var(--oro)}
+.door p{font-size:.95rem;color:var(--marfil-soft)}
+.door .go{display:inline-block;margin-top:1rem;font-size:.82rem;font-weight:700;color:var(--oro);opacity:.9}
+@media(max-width:820px){.doors{grid-template-columns:1fr}}
 
-    /* Scrollbar */
-    ::-webkit-scrollbar { width: 5px; }
-    ::-webkit-scrollbar-track { background: var(--verde); }
-    ::-webkit-scrollbar-thumb { background: var(--oro); border-radius: 3px; }
+/* ===== ESPACIOS GUIADOS ===== */
+.espacio .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.espacio.rev .wrap{direction:rtl}.espacio.rev .wrap>*{direction:ltr}
+.espacio img{width:100%;border-radius:var(--radio);box-shadow:var(--sombra);aspect-ratio:4/3;object-fit:cover}
+.espacio h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:.4rem 0 1rem}
+.espacio p{color:var(--marfil-soft);margin-bottom:1rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.chip{font-size:.78rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;background:rgba(15,92,110,.25);border:1px solid rgba(15,92,110,.5);color:var(--marfil)}
+.espacio.alt{background:var(--verde2)}
+@media(max-width:820px){.espacio .wrap,.espacio.rev .wrap{grid-template-columns:1fr;direction:ltr}}
 
-    /* ========== NAV ========== */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      padding: 16px 40px;
-      display: flex; align-items: center; justify-content: space-between;
-      transition: background 0.4s, backdrop-filter 0.4s;
-    }
-    nav.scrolled {
-      background: rgba(11, 61, 46, 0.92);
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
-    }
-    .nav-logo {
-      display: flex; align-items: center; gap: 12px;
-      text-decoration: none;
-    }
-    .nav-logo img { height: 36px; filter: drop-shadow(0 0 6px var(--glow-oro)); }
-    .nav-brand {
-      font-family: 'Playfair Display', serif;
-      font-size: 1rem; font-weight: 700;
-      color: var(--oro); letter-spacing: 0.05em;
-    }
-    .nav-links { display: flex; gap: 32px; list-style: none; }
-    .nav-links a {
-      color: var(--marfil); font-size: 0.8rem; font-weight: 500;
-      text-decoration: none; letter-spacing: 0.1em; text-transform: uppercase;
-      transition: color 0.3s;
-    }
-    .nav-links a:hover { color: var(--oro); }
-    .nav-cta {
-      background: transparent;
-      border: 1.5px solid var(--oro);
-      color: var(--oro) !important;
-      padding: 8px 20px; border-radius: 40px;
-      transition: background 0.3s, color 0.3s !important;
-    }
-    .nav-cta:hover { background: var(--oro) !important; color: var(--verde) !important; }
+/* aviso compliance bienestar */
+.nota-amway{font-size:.78rem;color:rgba(248,245,236,.6);border-left:2px solid rgba(212,175,55,.4);padding:.3rem 0 .3rem .8rem;margin-top:1rem;font-style:italic}
 
-    @media (max-width: 768px) {
-      nav { padding: 14px 20px; }
-      .nav-links { display: none; }
-    }
+/* ===== QUIÉN SOY ===== */
+.quien{background:var(--verde-hondo)}
+.quien .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
+.quien img{width:100%;max-width:340px;border-radius:var(--radio);box-shadow:var(--sombra)}
+.quien .sigla{margin:.4rem 0 .2rem;color:var(--marfil);opacity:.92;line-height:1.7}.quien .sigla b{color:var(--oro);font-weight:700}.quien .lema{font-style:italic;color:var(--marfil);opacity:.8;margin:0 0 .6rem}
+.quien blockquote{font-family:'Playfair Display';font-style:italic;font-size:1.3rem;color:var(--marfil);border:none;margin:1rem 0}
+@media(max-width:820px){.quien .wrap{grid-template-columns:1fr;text-align:center}.quien img{margin:0 auto}}
 
-    /* ========== HERO ========== */
-    #hero {
-      min-height: 100vh;
-      display: flex; align-items: center; justify-content: center;
-      padding: 100px 40px 60px;
-      position: relative; overflow: hidden;
-    }
-    .hero-bg {
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse 80% 60% at 60% 40%, rgba(15, 92, 110, 0.25) 0%, transparent 70%),
-                  radial-gradient(ellipse 50% 50% at 20% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 60%),
-                  var(--verde);
-    }
-    .hero-particles {
-      position: absolute; inset: 0; pointer-events: none;
-      background-image:
-        radial-gradient(circle, rgba(212,175,55,0.5) 1px, transparent 1px),
-        radial-gradient(circle, rgba(212,175,55,0.3) 1px, transparent 1px);
-      background-size: 60px 60px, 30px 30px;
-      background-position: 0 0, 15px 15px;
-      opacity: 0.12;
-    }
+/* ===== EMBUDO / FORM ===== */
+.embudo{background:
+  radial-gradient(700px 400px at 85% 10%,rgba(15,92,110,.3),transparent 60%),
+  linear-gradient(180deg,var(--verde2),var(--verde-hondo))}
+.embudo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.embudo h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:1rem}
+.embudo .steps{list-style:none;margin-top:1.4rem}
+.embudo .steps li{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:.9rem;font-size:.95rem;color:var(--marfil-soft)}
+.embudo .steps .dot{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(212,175,55,.15);border:1px solid var(--oro);color:var(--oro);font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.card-form{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.22);border-radius:var(--radio);padding:2rem;box-shadow:var(--sombra)}
+.card-form h3{color:var(--oro);font-size:1.4rem;margin-bottom:.3rem}
+.card-form .fine{font-size:.82rem;color:var(--marfil-soft);margin-bottom:1.3rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.8rem;font-weight:600;margin-bottom:.35rem;color:var(--marfil-soft)}
+.field input,.field select{width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(248,245,236,.2);background:rgba(7,30,20,.5);color:var(--marfil);font-family:inherit;font-size:.95rem}
+.field input:focus,.field select:focus{outline:none;border-color:var(--oro)}
+.card-form .btn{width:100%;justify-content:center;margin-top:.5rem}
+.ok-msg{display:none;text-align:center;padding:1rem;background:rgba(37,211,102,.12);border:1px solid var(--wa);border-radius:12px;color:#aef0c4;font-size:.9rem;margin-top:1rem}
+@media(max-width:820px){.embudo .wrap{grid-template-columns:1fr}}
 
-    .hero-inner {
-      position: relative; z-index: 1;
-      display: grid; grid-template-columns: 1fr 420px;
-      gap: 60px; align-items: center;
-      max-width: 1200px; width: 100%;
-    }
+/* ===== FOOTER ===== */
+footer{background:var(--verde-hondo);border-top:1px solid rgba(212,175,55,.15);padding:3rem 0 2rem;font-size:.86rem}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer img{height:46px;margin-bottom:.8rem}
+footer h4{color:var(--oro);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.7rem}
+footer a{display:block;opacity:.8;margin-bottom:.4rem}footer a:hover{opacity:1;color:var(--oro)}
+.disclaimer{font-size:.74rem;color:rgba(248,245,236,.5);border-top:1px solid rgba(255,255,255,.08);padding-top:1.4rem;line-height:1.7}
+@media(max-width:820px){footer .grid{grid-template-columns:1fr}}
 
-    /* IG Card */
-    .ig-card {
-      background: rgba(11, 61, 46, 0.6);
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      border-radius: 24px;
-      padding: 32px 28px;
-      backdrop-filter: blur(20px);
-      box-shadow: 0 8px 60px rgba(0,0,0,0.4), 0 0 40px rgba(212,175,55,0.06);
-      position: relative;
-    }
-    .ig-card::before {
-      content: '';
-      position: absolute; top: -1px; left: 20%; right: 20%;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--oro), transparent);
-    }
+/* panel back-office nota */
+.backoffice{text-align:center;background:var(--verde);padding:2.6rem 0}
+.backoffice .pill{display:inline-flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.25);padding:.7rem 1.3rem;border-radius:999px;color:var(--marfil-soft)}
 
-    .ig-card-header {
-      display: flex; align-items: center; gap: 16px; margin-bottom: 16px;
-    }
-
-    .ig-avatar-wrap {
-      position: relative; flex-shrink: 0;
-      width: 80px; height: 80px;
-    }
-    .ig-avatar-ring {
-      position: absolute; inset: -3px;
-      border-radius: 50%;
-      background: conic-gradient(var(--oro), var(--petroleo), var(--oro-light), var(--petroleo), var(--oro));
-      animation: spin 4s linear infinite;
-    }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .ig-avatar-inner {
-      position: absolute; inset: 3px;
-      border-radius: 50%;
-      background: var(--verde);
-      overflow: hidden;
-    }
-    .ig-avatar-inner img {
-      width: 100%; height: 100%; object-fit: cover;
-    }
-
-    .ig-name-block { flex: 1; }
-    .ig-name {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.15rem; font-weight: 700;
-      color: var(--marfil); margin-bottom: 2px;
-      display: flex; align-items: center; gap: 6px;
-    }
-    .ig-verified {
-      width: 18px; height: 18px; flex-shrink: 0;
-      background: linear-gradient(135deg, #1DA1F2, #0078d4);
-      border-radius: 50%;
-      display: inline-flex; align-items: center; justify-content: center;
-      box-shadow: 0 2px 8px rgba(29, 161, 242, 0.4);
-    }
-    .ig-verified svg { width: 10px; height: 10px; }
-    .ig-handle {
-      font-size: 0.78rem; color: var(--oro); font-weight: 500;
-      text-decoration: none; transition: opacity 0.2s;
-    }
-    .ig-handle:hover { opacity: 0.8; }
-    .ig-category { font-size: 0.72rem; color: var(--texto-muted); margin-top: 3px; }
-
-    .ig-stats {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 2px; margin: 18px 0;
-      background: rgba(212,175,55,0.1); border-radius: 12px; overflow: hidden;
-    }
-    .ig-stat {
-      padding: 12px 8px; text-align: center;
-      background: rgba(11,61,46,0.5);
-    }
-    .ig-stat-num {
-      font-size: 1.1rem; font-weight: 700; color: var(--oro);
-      font-family: 'Playfair Display', serif;
-      display: block;
-    }
-    .ig-stat-label { font-size: 0.68rem; color: var(--texto-muted); text-transform: uppercase; letter-spacing: 0.05em; }
-
-    .ig-bio {
-      font-size: 0.82rem; line-height: 1.6; color: var(--texto-muted);
-      margin-bottom: 16px;
-    }
-
-    .ig-btns {
-      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px;
-    }
-    .ig-btn {
-      flex: 1; min-width: 80px;
-      padding: 10px 12px; border-radius: 10px;
-      font-size: 0.75rem; font-weight: 600;
-      text-align: center; text-decoration: none;
-      cursor: pointer; transition: all 0.25s;
-      font-family: 'Montserrat', sans-serif;
-    }
-    .ig-btn-primary {
-      background: var(--oro); color: var(--verde);
-      border: none;
-    }
-    .ig-btn-primary:hover { background: var(--oro-light); transform: translateY(-1px); }
-    .ig-btn-secondary {
-      background: rgba(212,175,55,0.12); color: var(--marfil);
-      border: 1px solid rgba(212,175,55,0.3);
-    }
-    .ig-btn-secondary:hover { background: rgba(212,175,55,0.2); }
-
-    /* Mini photo grid */
-    .ig-grid-label {
-      font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em;
-      color: var(--texto-muted); margin-bottom: 8px;
-    }
-    .ig-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 3px; border-radius: 10px; overflow: hidden;
-    }
-    .ig-grid-cell {
-      aspect-ratio: 1;
-      background: linear-gradient(135deg, var(--verde-mid), var(--petroleo));
-      position: relative; overflow: hidden;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .ig-grid-cell img { width: 100%; height: 100%; object-fit: cover; }
-    .ig-grid-placeholder {
-      width: 100%; height: 100%;
-      display: flex; align-items: center; justify-content: center;
-      flex-direction: column; gap: 4px;
-    }
-    .ig-grid-placeholder span {
-      font-size: 1.2rem; opacity: 0.6;
-    }
-    .ig-card-pilar {
-      border: 1px solid rgba(212,175,55,0.2);
-    }
-    .ig-pilar-inner {
-      width: 100%; height: 100%;
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 3px;
-      padding: 8px;
-    }
-    .ig-pilar-icon { font-size: 1.4rem; line-height: 1; }
-    .ig-pilar-title {
-      font-size: 0.62rem; font-weight: 800;
-      color: var(--oro); letter-spacing: 0.12em;
-      text-transform: uppercase; line-height: 1;
-    }
-    .ig-pilar-sub {
-      font-size: 0.52rem; color: var(--texto-muted);
-      text-align: center; line-height: 1.2;
-    }
-
-    /* Hero text */
-    .hero-text { padding: 20px 0; }
-    .hero-eyebrow {
-      font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em;
-      color: var(--oro); font-weight: 600; margin-bottom: 16px;
-      display: flex; align-items: center; gap: 12px;
-    }
-    .hero-eyebrow::before, .hero-eyebrow::after {
-      content: ''; flex: 1 1 30px; max-width: 40px;
-      height: 1px; background: var(--oro); opacity: 0.5;
-    }
-    .hero-h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.8rem, 5vw, 4.5rem);
-      font-weight: 700; line-height: 1.1;
-      margin-bottom: 8px;
-    }
-    .hero-h1 .gold { color: var(--oro); }
-    .hero-h1 .italic { font-style: italic; }
-    .hero-sub {
-      font-size: 1.1rem; color: var(--texto-muted);
-      line-height: 1.6; margin: 20px 0 32px;
-      max-width: 520px;
-    }
-    .hero-charco-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(212,175,55,0.1); border: 1px solid rgba(212,175,55,0.25);
-      border-radius: 40px; padding: 10px 20px; margin-bottom: 32px;
-      font-size: 0.78rem; color: var(--oro); letter-spacing: 0.05em;
-    }
-    .hero-community {
-      display: flex; align-items: center; gap: 20px;
-    }
-    .hero-community-num {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.8rem; font-weight: 700; color: var(--oro);
-      line-height: 1;
-    }
-    .hero-community-label { font-size: 0.78rem; color: var(--texto-muted); max-width: 120px; }
-    .hero-divider { width: 1px; height: 50px; background: rgba(212,175,55,0.3); }
-
-    @media (max-width: 1024px) {
-      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
-      .ig-card { max-width: 420px; margin: 0 auto; }
-      .hero-text { order: -1; text-align: center; }
-      .hero-community { justify-content: center; }
-      .hero-sub { margin-left: auto; margin-right: auto; }
-    }
-    @media (max-width: 480px) {
-      #hero { padding: 90px 20px 50px; }
-    }
-
-    /* ========== SECTION BASE ========== */
-    section { padding: 90px 40px; }
-    .section-inner { max-width: 1200px; margin: 0 auto; }
-    .section-tag {
-      font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.2em;
-      color: var(--oro); font-weight: 600; margin-bottom: 12px;
-      display: flex; align-items: center; gap: 10px;
-    }
-    .section-tag::before { content: '—'; }
-    .section-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 700; line-height: 1.15;
-      margin-bottom: 24px;
-    }
-    .section-title .gold { color: var(--oro); }
-    .section-title .italic { font-style: italic; }
-
-    /* ========== CHARCO SECTION ========== */
-    #charco {
-      background: linear-gradient(180deg, var(--verde) 0%, rgba(15,92,110,0.15) 50%, var(--verde) 100%);
-    }
-    .charco-grid {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 60px; align-items: start;
-    }
-    .charco-intro {
-      font-size: 1rem; line-height: 1.8; color: var(--texto-muted);
-      margin-bottom: 28px;
-    }
-    .charco-intro strong { color: var(--marfil); }
-    .charco-acronym {
-      display: flex; flex-direction: column; gap: 12px; margin-top: 40px;
-    }
-    .acronym-row {
-      display: flex; align-items: flex-start; gap: 16px;
-      padding: 16px 20px;
-      background: rgba(212,175,55,0.05);
-      border: 1px solid rgba(212,175,55,0.15);
-      border-left: 3px solid var(--oro);
-      border-radius: 0 12px 12px 0;
-      transition: background 0.3s, transform 0.3s;
-    }
-    .acronym-row:hover { background: rgba(212,175,55,0.1); transform: translateX(4px); }
-    .acronym-letter {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.8rem; font-weight: 700; color: var(--oro);
-      line-height: 1; flex-shrink: 0; width: 28px;
-    }
-    .acronym-content {}
-    .acronym-word { font-size: 0.9rem; font-weight: 700; color: var(--marfil); margin-bottom: 2px; }
-    .acronym-desc { font-size: 0.78rem; color: var(--texto-muted); }
-
-    .charco-right { position: relative; }
-    .charco-image-wrap {
-      border-radius: 20px; overflow: hidden;
-      border: 1px solid rgba(212,175,55,0.2);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-      position: relative;
-    }
-    .charco-image-wrap img { width: 100%; display: block; }
-    .charco-image-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(to top, rgba(11,61,46,0.7) 0%, transparent 50%);
-    }
-    .charco-badge-float {
-      position: absolute; bottom: 24px; left: 24px; right: 24px;
-      background: rgba(11,61,46,0.85);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(212,175,55,0.3);
-      border-radius: 12px; padding: 16px 20px;
-    }
-    .charco-badge-float .quote {
-      font-family: 'Playfair Display', serif; font-style: italic;
-      font-size: 0.9rem; color: var(--marfil); margin-bottom: 8px;
-    }
-    .charco-badge-float .author { font-size: 0.72rem; color: var(--oro); }
-
-    @media (max-width: 900px) {
-      .charco-grid { grid-template-columns: 1fr; gap: 40px; }
-    }
-    @media (max-width: 480px) {
-      section { padding: 70px 20px; }
-    }
-
-    /* ========== NEGOCIO SECTION ========== */
-    #negocio {
-      background: rgba(11,61,46,0.5);
-    }
-    .negocio-header { text-align: center; margin-bottom: 40px; }
-
-    /* Flujo visual */
-    .ecosistema-flujo {
-      display: flex; align-items: center; justify-content: center;
-      gap: 16px; margin-bottom: 48px;
-    }
-    .flujo-step {
-      text-align: center;
-      background: rgba(212,175,55,0.08); border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 12px; padding: 12px 28px;
-    }
-    .flujo-num { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--oro); line-height: 1; }
-    .flujo-label { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--texto-muted); margin-top: 4px; }
-    .flujo-arrow { font-size: 1.2rem; color: var(--oro); opacity: 0.6; }
-
-    /* Resumen inferior */
-    .ecosistema-resumen {
-      display: flex; align-items: center; justify-content: center;
-      gap: 20px; flex-wrap: wrap;
-      background: rgba(11,61,46,0.6);
-      border: 1px solid rgba(212,175,55,0.15);
-      border-radius: 16px; padding: 24px 32px;
-    }
-    .resumen-item { display: flex; align-items: center; gap: 12px; }
-    .resumen-icon { font-size: 1.8rem; flex-shrink: 0; }
-    .resumen-title { font-size: 0.85rem; font-weight: 700; color: var(--marfil); }
-    .resumen-desc { font-size: 0.72rem; color: var(--texto-muted); }
-    .resumen-flecha { font-size: 1.4rem; color: rgba(212,175,55,0.4); }
-
-    .negocio-card-header { margin: -36px -28px 20px; padding: 24px 28px 20px; }
-
-    @media (max-width: 600px) {
-      .ecosistema-flujo { gap: 8px; }
-      .flujo-step { padding: 10px 16px; }
-      .ecosistema-resumen { flex-direction: column; gap: 16px; }
-      .resumen-flecha { transform: rotate(90deg); }
-    }
-    .negocio-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
-    }
-    .negocio-card {
-      background: rgba(11,61,46,0.6);
-      border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 20px; padding: 36px 28px;
-      text-align: center; position: relative; overflow: hidden;
-      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
-    }
-    .negocio-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 16px 60px rgba(0,0,0,0.3), 0 0 30px var(--glow-oro);
-      border-color: rgba(212,175,55,0.5);
-    }
-    .negocio-card::before {
-      content: '';
-      position: absolute; top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, transparent, var(--oro), transparent);
-      opacity: 0; transition: opacity 0.3s;
-    }
-    .negocio-card:hover::before { opacity: 1; }
-    .negocio-step {
-      display: inline-block;
-      background: rgba(212,175,55,0.15); border: 1px solid rgba(212,175,55,0.3);
-      border-radius: 40px; padding: 4px 14px;
-      font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.15em;
-      color: var(--oro); margin-bottom: 20px;
-    }
-    .negocio-icon { font-size: 2.8rem; margin-bottom: 16px; display: block; }
-    .negocio-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.3rem; font-weight: 700; color: var(--marfil);
-      margin-bottom: 12px;
-    }
-    .negocio-desc { font-size: 0.82rem; color: var(--texto-muted); line-height: 1.7; }
-    .negocio-items { list-style: none; text-align: left; margin-top: 16px; }
-    .negocio-items li {
-      font-size: 0.78rem; color: var(--texto-muted);
-      padding: 6px 0; border-bottom: 1px solid rgba(248,245,236,0.07);
-      display: flex; align-items: center; gap: 8px;
-    }
-    .negocio-items li::before { content: '→'; color: var(--oro); flex-shrink: 0; }
-
-    @media (max-width: 900px) {
-      .negocio-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
-    }
-
-    /* ========== METRICS SECTION ========== */
-    #metricas {
-      background: linear-gradient(135deg, rgba(15,92,110,0.2) 0%, rgba(11,61,46,0.95) 50%, rgba(15,92,110,0.15) 100%);
-    }
-    .metricas-header { text-align: center; margin-bottom: 60px; }
-    .metricas-grid {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
-    }
-    .metrica-card {
-      background: rgba(11,61,46,0.7);
-      border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 18px; padding: 32px 20px; text-align: center;
-      transition: border-color 0.3s, transform 0.3s;
-    }
-    .metrica-card:hover { border-color: rgba(212,175,55,0.5); transform: translateY(-4px); }
-    .metrica-num {
-      font-family: 'Playfair Display', serif;
-      font-size: 3rem; font-weight: 700; color: var(--oro);
-      line-height: 1; margin-bottom: 8px;
-      display: block;
-    }
-    .metrica-unit { font-size: 1.5rem; }
-    .metrica-label { font-size: 0.75rem; color: var(--texto-muted); text-transform: uppercase; letter-spacing: 0.1em; }
-    @media (max-width: 900px) {
-      .metricas-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 480px) {
-      .metricas-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    }
-
-    /* ========== TESTIMONIO ========== */
-    #testimonio { background: var(--verde); }
-    .testimonio-wrap {
-      max-width: 800px; margin: 0 auto; text-align: center;
-      position: relative;
-    }
-    .testimonio-marks {
-      font-family: 'Playfair Display', serif;
-      font-size: 8rem; line-height: 0.5; color: var(--oro);
-      opacity: 0.2; margin-bottom: -20px; display: block;
-    }
-    .testimonio-text {
-      font-family: 'Playfair Display', serif; font-style: italic;
-      font-size: clamp(1.1rem, 2.5vw, 1.4rem); line-height: 1.7;
-      color: var(--marfil); margin-bottom: 28px;
-    }
-    .testimonio-author {
-      display: flex; align-items: center; justify-content: center; gap: 14px;
-    }
-    .testimonio-avatar {
-      width: 48px; height: 48px; border-radius: 50%; overflow: hidden;
-      border: 2px solid var(--oro);
-      flex-shrink: 0;
-    }
-    .testimonio-avatar img { width: 100%; height: 100%; object-fit: cover; }
-    .testimonio-name-block { text-align: left; }
-    .testimonio-name { font-size: 0.9rem; font-weight: 700; color: var(--marfil); }
-    .testimonio-role { font-size: 0.75rem; color: var(--oro); }
-
-    /* ========== PAGOS ========== */
-    #pagos {
-      background: rgba(11,61,46,0.4);
-    }
-    .pagos-header { text-align: center; margin-bottom: 60px; }
-    .pagos-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 900px; margin: 0 auto;
-    }
-    .pago-card {
-      background: rgba(11,61,46,0.7);
-      border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 16px; padding: 28px;
-      display: flex; align-items: flex-start; gap: 16px;
-      transition: border-color 0.3s, transform 0.3s;
-    }
-    .pago-card:hover { border-color: rgba(212,175,55,0.4); transform: translateY(-3px); }
-    .pago-icon { font-size: 2rem; flex-shrink: 0; }
-    .pago-title { font-size: 0.9rem; font-weight: 700; color: var(--marfil); margin-bottom: 4px; }
-    .pago-desc { font-size: 0.78rem; color: var(--texto-muted); line-height: 1.5; }
-    .pago-highlight { color: var(--oro); font-weight: 700; }
-    @media (max-width: 600px) { .pagos-grid { grid-template-columns: 1fr; } }
-
-    /* ========== CONTACTO ========== */
-    #contacto {
-      background: linear-gradient(180deg, var(--verde) 0%, rgba(15,92,110,0.15) 100%);
-    }
-    .contacto-inner {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;
-    }
-    .contacto-cta {
-      background: rgba(212,175,55,0.08);
-      border: 1px solid rgba(212,175,55,0.25);
-      border-radius: 20px; padding: 36px;
-    }
-    .contacto-cta .section-title { font-size: 1.8rem; margin-bottom: 16px; }
-    .contacto-desc {
-      font-size: 0.9rem; color: var(--texto-muted); line-height: 1.7; margin-bottom: 28px;
-    }
-    .contacto-links { display: flex; flex-direction: column; gap: 14px; }
-    .contacto-link {
-      display: flex; align-items: center; gap: 14px;
-      padding: 14px 18px; border-radius: 12px;
-      background: rgba(11,61,46,0.5);
-      border: 1px solid rgba(212,175,55,0.15);
-      text-decoration: none; color: var(--marfil);
-      font-size: 0.85rem; font-weight: 500;
-      transition: all 0.3s;
-    }
-    .contacto-link:hover { border-color: rgba(212,175,55,0.4); background: rgba(212,175,55,0.08); color: var(--oro); }
-    .contacto-link-icon { font-size: 1.4rem; flex-shrink: 0; }
-    .contacto-link-label { font-size: 0.68rem; color: var(--texto-muted); text-transform: uppercase; letter-spacing: 0.1em; }
-    .contacto-link-value { font-weight: 600; }
-
-    .contacto-form {
-      background: rgba(11,61,46,0.5);
-      border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 20px; padding: 36px;
-    }
-    .form-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.4rem; font-weight: 700; color: var(--marfil);
-      margin-bottom: 24px;
-    }
-    .form-group { margin-bottom: 18px; }
-    .form-group label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--texto-muted); margin-bottom: 8px; }
-    .form-group input, .form-group textarea, .form-group select {
-      width: 100%; padding: 12px 16px;
-      background: rgba(11,61,46,0.7);
-      border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 10px; color: var(--marfil);
-      font-family: 'Montserrat', sans-serif; font-size: 0.85rem;
-      outline: none; transition: border-color 0.3s;
-    }
-    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
-      border-color: rgba(212,175,55,0.5);
-    }
-    .form-group textarea { resize: vertical; min-height: 100px; }
-    .form-group select option { background: var(--verde); }
-    .btn-enviar {
-      width: 100%; padding: 15px;
-      background: linear-gradient(135deg, var(--oro), var(--oro-light));
-      color: var(--verde); font-family: 'Montserrat', sans-serif;
-      font-size: 0.85rem; font-weight: 700; letter-spacing: 0.1em;
-      text-transform: uppercase; border: none; border-radius: 10px;
-      cursor: pointer; transition: all 0.3s;
-    }
-    .btn-enviar:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212,175,55,0.3); }
-
-    @media (max-width: 900px) {
-      .contacto-inner { grid-template-columns: 1fr; gap: 32px; }
-    }
-
-    /* ========== FOOTER ========== */
-    footer {
-      background: rgba(0,0,0,0.3);
-      border-top: 1px solid rgba(212,175,55,0.15);
-      padding: 40px;
-      text-align: center;
-    }
-    .footer-logo { margin-bottom: 20px; }
-    .footer-logo img { height: 66px; width: auto; object-fit: contain; opacity: 0.95; border-radius: 10px; }
-    .footer-tagline {
-      font-family: 'Playfair Display', serif; font-style: italic;
-      font-size: 0.9rem; color: var(--texto-muted); margin-bottom: 24px;
-    }
-    .footer-redes { display: flex; justify-content: center; gap: 16px; margin-bottom: 24px; }
-    .footer-red {
-      width: 42px; height: 42px; border-radius: 50%;
-      background: rgba(212,175,55,0.1);
-      border: 1px solid rgba(212,175,55,0.25);
-      display: flex; align-items: center; justify-content: center;
-      text-decoration: none; font-size: 1rem; color: var(--marfil);
-      transition: all 0.3s;
-    }
-    .footer-red:hover { background: rgba(212,175,55,0.2); border-color: var(--oro); color: var(--oro); }
-    .footer-copy { font-size: 0.72rem; color: rgba(248,245,236,0.35); }
-    .footer-legal {
-      font-size: 0.66rem; line-height: 1.6; color: rgba(248,245,236,0.28);
-      max-width: 680px; margin: 14px auto 0; padding-top: 14px;
-      border-top: 1px solid rgba(248,245,236,0.08);
-    }
-
-    /* ========== REVEAL ANIMATIONS ========== */
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
-    .reveal-delay-5 { transition-delay: 0.5s; }
-
-    /* WA Float */
-    .wa-float {
-      position: fixed; bottom: 28px; right: 28px; z-index: 50;
-      width: 58px; height: 58px; border-radius: 50%;
-      background: #25D366; color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      text-decoration: none; font-size: 1.6rem;
-      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-    .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
-
-    /* ========== BANNER SISTEMA ========== */
-    .banner-sistema {
-      width: 100%; border-radius: 20px; overflow: hidden;
-      border: 1px solid rgba(212,175,55,0.25);
-      box-shadow: 0 12px 50px rgba(0,0,0,0.4);
-      position: relative; cursor: pointer;
-      transition: transform 0.3s, box-shadow 0.3s;
-      display: block; text-decoration: none;
-    }
-    .banner-sistema:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 40px var(--glow-oro); }
-    .banner-sistema img { width: 100%; display: block; }
-    .banner-sistema-cta {
-      position: absolute; bottom: 0; left: 0; right: 0;
-      padding: 20px 28px;
-      background: linear-gradient(to top, rgba(11,61,46,0.92) 0%, transparent 100%);
-      display: flex; align-items: center; justify-content: space-between;
-    }
-    .banner-sistema-cta span {
-      font-size: 0.8rem; font-weight: 700; color: var(--oro);
-      text-transform: uppercase; letter-spacing: 0.15em;
-    }
-    .banner-sistema-cta .arrow {
-      width: 36px; height: 36px; border-radius: 50%;
-      background: var(--oro); color: var(--verde);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1rem; font-weight: 700; flex-shrink: 0;
-    }
-
-    /* ========== PRODUCTOS SECTION ========== */
-    #productos { background: var(--verde); }
-    .productos-header { text-align: center; margin-bottom: 60px; }
-    .productos-layout {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 40px; align-items: start; margin-bottom: 50px;
-    }
-    .productos-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
-    }
-    .producto-card {
-      background: rgba(11,61,46,0.7);
-      border: 1px solid rgba(212,175,55,0.15);
-      border-radius: 14px; overflow: hidden;
-      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
-      cursor: pointer;
-    }
-    .producto-card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(212,175,55,0.4);
-      box-shadow: 0 10px 40px rgba(0,0,0,0.3), 0 0 20px var(--glow-oro);
-    }
-    .producto-img {
-      aspect-ratio: 3/4; overflow: hidden; position: relative;
-    }
-    .producto-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
-    .producto-card:hover .producto-img img { transform: scale(1.05); }
-    .producto-badge {
-      position: absolute; top: 8px; left: 8px;
-      background: rgba(11,61,46,0.9); border: 1px solid var(--oro);
-      border-radius: 20px; padding: 3px 10px;
-      font-size: 0.6rem; font-weight: 700; color: var(--oro);
-      text-transform: uppercase; letter-spacing: 0.1em;
-    }
-    .cuadros-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
-    }
-    .cuadro-card {
-      background: rgba(11,61,46,0.7);
-      border: 1px solid rgba(212,175,55,0.15);
-      border-radius: 14px; overflow: hidden;
-      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
-    }
-    .cuadro-card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(212,175,55,0.4);
-      box-shadow: 0 10px 40px rgba(0,0,0,0.3), 0 0 20px var(--glow-oro);
-    }
-    .cuadro-img { aspect-ratio: 4/3; overflow: hidden; }
-    .cuadro-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
-    .cuadro-card:hover .cuadro-img img { transform: scale(1.05); }
-    .cuadro-info, .producto-info {
-      padding: 12px 14px;
-    }
-    .cuadro-cat, .producto-cat {
-      font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.12em;
-      color: var(--oro); margin-bottom: 4px;
-    }
-    .cuadro-name, .producto-name {
-      font-size: 0.8rem; font-weight: 600; color: var(--marfil);
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    }
-    .productos-cta-wrap { text-align: center; margin-top: 20px; }
-    .btn-tienda {
-      display: inline-flex; align-items: center; gap: 10px;
-      background: linear-gradient(135deg, var(--oro), var(--oro-light));
-      color: var(--verde); font-family: 'Montserrat', sans-serif;
-      font-size: 0.85rem; font-weight: 800; letter-spacing: 0.12em;
-      text-transform: uppercase; padding: 16px 40px; border-radius: 50px;
-      text-decoration: none; transition: all 0.3s;
-      box-shadow: 0 6px 24px rgba(212,175,55,0.3);
-    }
-    .btn-tienda:hover { transform: translateY(-3px); box-shadow: 0 10px 36px rgba(212,175,55,0.45); }
-
-    @media (max-width: 900px) {
-      .productos-layout { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 600px) {
-      .productos-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    /* Gold line divider */
-    .gold-divider {
-      width: 60px; height: 2px;
-      background: linear-gradient(90deg, transparent, var(--oro), transparent);
-      margin: 20px 0;
-    }
-    .gold-divider-center { margin: 20px auto; }
-    /* ===== Sistema de color v1.3: verde base + negro (ritmo) + azul petróleo (acento) ===== */
-    :root { --negro:#06120e; --negro-2:#040b09; --petroleo-light:#1aa0bd; --petroleo-glow:rgba(26,160,189,0.28); }
-    #video-plan{ background:linear-gradient(180deg,var(--verde) 0%,var(--negro) 16%,var(--negro) 84%,var(--verde) 100%)!important; }
-    #productos{ background:var(--negro)!important; }
-    #contacto{ background:linear-gradient(180deg,var(--verde),var(--negro))!important; }
-    footer{ background:var(--negro-2)!important; }
-    #nav.scrolled{ background:rgba(6,18,14,0.92)!important; backdrop-filter:blur(10px); }
-    .acronym-row:nth-child(even) .acronym-letter{ color:var(--petroleo-light); }
-    .acronym-row:hover{ background:rgba(26,160,189,0.10); border-left:2px solid var(--petroleo-light); }
-    .gold-divider{ background:linear-gradient(90deg,transparent,var(--oro),var(--petroleo-light),transparent); }
-    .metricas-grid-3{ grid-template-columns:repeat(3,1fr)!important; max-width:760px; margin:0 auto; }
-    @media(max-width:640px){ .metricas-grid-3{ grid-template-columns:1fr!important; } }
-    .metrica-card{ border-color:rgba(26,160,189,0.22); }
-    .metrica-card:hover{ border-color:var(--petroleo-light); box-shadow:0 12px 40px var(--petroleo-glow); }
-    .metrica-card:nth-child(even) .metrica-num{ color:var(--petroleo-light); }
-    .producto-card{ transition:transform .3s, box-shadow .3s; }
-    .producto-card:hover{ transform:translateY(-6px); box-shadow:0 16px 40px rgba(0,0,0,0.55),0 0 0 1px var(--petroleo-glow); }
-    @media (prefers-reduced-motion:reduce){ *{ animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
-  </style>
+.parte{position:absolute;top:.9rem;left:.9rem;z-index:5;font:700 .7rem Montserrat,sans-serif;letter-spacing:.06em;color:#061a12;background:var(--oro);padding:.32rem .7rem;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35);pointer-events:none}
+footer{position:relative}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav id="nav">
-    <a href="#hero" class="nav-logo">
-      <img src="assets/isotipo-charco-web.png" alt="Yo Soy Charco" />
-      <span class="nav-brand">YO SOY C.H.A.R.C.O.</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#charco">El Sistema</a></li>
-      <li><a href="#negocio">Negocios</a></li>
-      <li><a href="#productos">Tienda</a></li>
-      <li><a href="#metricas">Resultados</a></li>
-      <li><a href="#contacto" class="nav-cta">Conectar</a></li>
-    </ul>
-  </nav>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-particles"></div>
-    <div class="hero-inner">
+<nav class="nav"><div class="wrap">
+  <img src="/assets/charco/logo-charco-web.webp" alt="Yo Soy Charco">
+  <div class="nav-links">
+    <a href="#mirada">El ecosistema</a>
+    <a href="#libros">Libros</a>
+    <a href="#bienestar">Bienestar</a>
+    <a href="#comunidad">Comunidad</a>
+    <a href="#sumate">Escribime</a>
+  </div>
+  <a href="#sumate" class="btn btn-oro" style="padding:.6rem 1.3rem">Quiero empezar</a>
+</div></nav>
 
-      <!-- IG Card -->
-      <div class="ig-card reveal">
-        <div class="ig-card-header">
-          <div class="ig-avatar-wrap">
-            <div class="ig-avatar-ring"></div>
-            <div class="ig-avatar-inner">
-              <img src="assets/hernan-perfil.webp" alt="Hernán Alejandro Venegas Lagos" style="object-position:center 14%;" onerror="this.src='assets/instagram/profile.jpg'" />
-            </div>
-          </div>
-          <div class="ig-name-block">
-            <div class="ig-name">
-              Hernán Alejandro Venegas Lagos
-              <span class="ig-verified">
-                <svg viewBox="0 0 24 24" fill="white"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              </span>
-            </div>
-            <a class="ig-handle" href="https://www.instagram.com/hernanalejandrovenegaslagos" target="_blank" rel="noopener">
-              @hernanalejandrovenegaslagos
-            </a>
-            <div class="ig-category">Ingeniería de Vida · Plottier, Neuquén</div>
-          </div>
-        </div>
-
-        <div class="ig-stats">
-          <div class="ig-stat">
-            <span class="ig-stat-num" style="font-size:0.78rem;line-height:1.3;">Ingeniería</span>
-            <span class="ig-stat-label">de Vida</span>
-          </div>
-          <div class="ig-stat">
-            <span class="ig-stat-num" style="font-size:0.78rem;line-height:1.3;">Mentor</span>
-            <span class="ig-stat-label">Vida integral</span>
-          </div>
-          <div class="ig-stat">
-            <span class="ig-stat-num" style="font-size:0.78rem;line-height:1.3;">Plottier</span>
-            <span class="ig-stat-label">Neuquén, Argentina</span>
-          </div>
-        </div>
-
-        <p class="ig-bio">
-          Mentor de vida integral. Consciencia · Hábitos · Acción · Resultados · Congruencia · Oportunidad.<br/>
-          <em>"Salud, Mente y Libertad para el líder moderno."</em>
-        </p>
-
-        <div class="ig-btns">
-          <a class="ig-btn ig-btn-primary" href="https://www.instagram.com/hernanalejandrovenegaslagos" target="_blank" rel="noopener">Seguir en IG</a>
-          <a class="ig-btn ig-btn-secondary" href="https://wa.me/5492996335329" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="ig-btn ig-btn-secondary" href="#contacto">Contactar</a>
-        </div>
-
-        <p class="ig-grid-label">Mente · Cuerpo · Libertad</p>
-        <div class="ig-grid">
-
-          <!-- (1,1) FOTO salud/nutrición — arriba del cuadrito SALUD -->
-          <div class="ig-grid-cell">
-            <img src="assets/mosaico-salud.webp" alt="Hernán Alejandro Venegas Lagos — bienestar y medio ambiente" loading="lazy" decoding="async"
-              style="object-fit:cover;width:100%;height:100%;object-position:center;" />
-          </div>
-
-          <!-- (1,2) Cuadrito LIBROS / Charco Libros -->
-          <div class="ig-grid-cell ig-card-pilar" style="background:linear-gradient(145deg,#0B3D2E,#0e4d3a);">
-            <div class="ig-pilar-inner">
-              <span class="ig-pilar-icon">📚</span>
-              <span class="ig-pilar-title">LIBROS</span>
-              <span class="ig-pilar-sub">Charco Libros</span>
-            </div>
-          </div>
-
-          <!-- (1,3) FOTO equipo/red (arriba de SISTEMA) -->
-          <div class="ig-grid-cell">
-            <img src="assets/mosaico-equipo.webp" alt="Red de socios — equipo Yo Soy Charco" loading="lazy" decoding="async"
-              style="object-fit:cover;width:100%;height:100%;object-position:center 26%;" />
-          </div>
-
-          <!-- (2,1) Cuadrito SALUD (debajo de la foto de frutas) -->
-          <div class="ig-grid-cell ig-card-pilar" style="background:linear-gradient(145deg,#0a3020,#0F5C6E55,#0a2a1e);">
-            <div class="ig-pilar-inner">
-              <span class="ig-pilar-icon">🌿</span>
-              <span class="ig-pilar-title">SALUD</span>
-              <span class="ig-pilar-sub">Bienestar y Medio Ambiente</span>
-            </div>
-          </div>
-
-          <!-- (2,2) FOTO papá + hijo leyendo (debajo de LIBROS) -->
-          <div class="ig-grid-cell">
-            <img src="assets/mosaico-lectura.webp" alt="Hernán leyendo con su hijo" loading="lazy" decoding="async"
-              style="object-fit:cover;width:100%;height:100%;object-position:center 42%;" />
-          </div>
-
-          <!-- (2,3) Cuadrito SISTEMA / Red de Socios (debajo de la foto del equipo) -->
-          <div class="ig-grid-cell ig-card-pilar" style="background:linear-gradient(145deg,#071e14,#0B3D2E);">
-            <div class="ig-pilar-inner">
-              <img src="assets/isotipo-charco-web.png" alt="" style="width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 0 6px rgba(212,175,55,.6));margin-bottom:3px;" />
-              <span class="ig-pilar-title" style="font-size:0.58rem;">SISTEMA</span>
-              <span class="ig-pilar-sub">Red de Socios</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Hero Text -->
-      <div class="hero-text">
-        <div class="hero-eyebrow reveal">Ingeniería de Vida</div>
-        <h1 class="hero-h1 reveal reveal-delay-1">
-          <span class="italic gold">Yo Soy</span><br/>
-          C.H.A.R.C.O.
-        </h1>
-        <div class="hero-charco-badge reveal reveal-delay-2">
-          <img src="assets/isotipo-charco-web.png" alt="" style="height:20px;" />
-          Ingeniería de Vida
-        </div>
-        <p class="hero-sub reveal reveal-delay-2">
-          Salud, Mente y Libertad para el líder moderno.<br/>
-          Sistemas que trabajan por vos mientras recuperás lo que más importa: <strong>tu tiempo y tu familia</strong>.
-        </p>
-        <div class="hero-community reveal reveal-delay-3">
-          <div>
-            <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:var(--oro);line-height:1.2;">Sistema<br/>Probado</div>
-          </div>
-          <div class="hero-divider"></div>
-          <div>
-            <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:var(--oro);line-height:1.2;">Mentoría<br/>Real</div>
-          </div>
-          <div class="hero-divider"></div>
-          <div>
-            <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:var(--oro);line-height:1.2;">Paso a<br/>Paso</div>
-          </div>
-        </div>
-      </div>
-
+<!-- HERO -->
+<header class="hero3d" id="hero">
+  
+  <canvas id="logo3d" aria-hidden="true"></canvas>
+  <img class="hero-fallback" src="/assets/charco/isotipo-charco-web.png" alt="">
+  <div class="hero-vignette"></div>
+  <div class="hero-caption" id="caption" aria-hidden="true"></div>
+  <div class="hero-copy" id="heroCopy">
+    <h1 class="wordmark"><span class="ws">Yo soy</span><span class="wc">C.H.A.R.C.O.</span></h1>
+    <p class="tag">Salud, mente y libertad para el líder moderno.</p>
+    <div class="hero-cta">
+      <a href="#mirada" class="btn btn-oro">Conocé el ecosistema →</a>
+      <a href="#sumate" class="btn btn-ghost">Hablá conmigo</a>
     </div>
-  </section>
+  </div>
+  <button class="replay" id="replay" type="button">Saltar ›</button>
+</header>
 
-  <!-- CHARCO / SOBRE MÍ -->
-  <section id="charco">
-    <div class="section-inner">
-      <div class="charco-grid">
-        <div>
-          <div class="section-tag reveal">El Sistema</div>
-          <h2 class="section-title reveal reveal-delay-1">
-            ¿Qué significa<br/><span class="italic gold">C.H.A.R.C.O.</span>?
-          </h2>
-          <p class="charco-intro reveal reveal-delay-2">
-            C.H.A.R.C.O. no es una marca. Es el camino que recorrí para dejar de correr detrás de todo y empezar a construir algo que trabaja por mí.<br/><br/>
-            Cada letra es un paso real. Aplicado en orden, genera <strong>el efecto charco</strong>: una onda que se expande sola desde tu salud hasta tu negocio, y de ahí a tu familia.
-          </p>
-
-          <div class="charco-acronym">
-            <div class="acronym-row reveal reveal-delay-1">
-              <span class="acronym-letter">C</span>
-              <div class="acronym-content">
-                <div class="acronym-word">Consciencia</div>
-                <div class="acronym-desc">Despertar mental · Libros · Programación interna</div>
-              </div>
-            </div>
-            <div class="acronym-row reveal reveal-delay-2">
-              <span class="acronym-letter">H</span>
-              <div class="acronym-content">
-                <div class="acronym-word">Hábitos</div>
-                <div class="acronym-desc">Salud · Rutinas diarias · Nutrición funcional</div>
-              </div>
-            </div>
-            <div class="acronym-row reveal reveal-delay-3">
-              <span class="acronym-letter">A</span>
-              <div class="acronym-content">
-                <div class="acronym-word">Acción</div>
-                <div class="acronym-desc">Ejecución consistente · Disciplina sin excusas</div>
-              </div>
-            </div>
-            <div class="acronym-row reveal reveal-delay-4">
-              <span class="acronym-letter">R</span>
-              <div class="acronym-content">
-                <div class="acronym-word">Resultados</div>
-                <div class="acronym-desc">Materialización financiera · Evidencia tangible</div>
-              </div>
-            </div>
-            <div class="acronym-row reveal reveal-delay-5">
-              <span class="acronym-letter">C</span>
-              <div class="acronym-content">
-                <div class="acronym-word">Congruencia</div>
-                <div class="acronym-desc">Lo que decís = lo que vivís. Sin doble discurso</div>
-              </div>
-            </div>
-            <div class="acronym-row reveal">
-              <span class="acronym-letter">O</span>
-              <div class="acronym-content">
-                <div class="acronym-word">Oportunidad</div>
-                <div class="acronym-desc">El sistema que genera libertad de tiempo y soberanía</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="charco-right reveal reveal-delay-2">
-          <div class="charco-image-wrap">
-            <img src="assets/hernan-perfil.webp" alt="Hernán Alejandro Venegas Lagos" />
-            <div class="charco-image-overlay"></div>
-            <div class="charco-badge-float">
-              <div class="quote">"El negocio no es el fin. Es el medio para recuperar lo que más importa."</div>
-              <div class="author">— Hernán Alejandro Venegas Lagos</div>
-            </div>
-          </div>
-          <div style="margin-top:28px; padding:24px; background:rgba(11,61,46,0.6); border:1px solid rgba(212,175,55,0.2); border-radius:16px;">
-            <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.15em; color:var(--oro); margin-bottom:12px;">Historia de origen</div>
-            <p style="font-size:0.85rem; line-height:1.7; color:var(--texto-muted);">
-              Durante 19 años estuve dentro del sistema tradicional de trabajo. Con el tiempo empecé a darme cuenta de algo que me impactó: si seguía por ese camino, podía terminar como muchos compañeros que, al mirar hacia atrás, sentían que no habían acompañado de verdad el crecimiento de sus hijos.<br/><br/>
-              En algún punto me pregunté: ¿para qué estoy haciendo todo esto? Y la respuesta fue simple y profunda: el <strong style="color:var(--oro);">tiempo</strong>. Eso era lo que quería recuperar.<br/><br/>
-              Después conocí un sistema que me dio herramientas concretas para crear un cambio real. Y desde ahí se reconstruyó C.H.A.R.C.O.<br/><br/>
-              Un sistema que une al ser humano, al padre, al empresario, al vendedor y a la persona que tiene conocimiento para aportar; todo dentro de una misma estructura, pensada para funcionar con orden, propósito y libertad.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HISTORIA + QUIÉN SOY -->
-  <style>
-    #historia { background: linear-gradient(180deg, var(--verde) 0%, var(--negro) 50%, var(--verde) 100%); }
-    .historia-wrap { max-width: 820px; margin: 0 auto; }
-    .historia-head { text-align: center; margin-bottom: 44px; }
-    .historia-lead {
-      font-family: 'Playfair Display', serif; font-style: italic;
-      font-size: clamp(1.1rem, 2.4vw, 1.5rem); line-height: 1.6;
-      color: var(--marfil); max-width: 700px; margin: 0 auto;
-    }
-    .historia-body p { font-size: 0.96rem; line-height: 1.95; color: var(--texto-muted); margin-bottom: 20px; }
-    .historia-body strong { color: var(--marfil); font-weight: 700; }
-    .historia-q {
-      background: rgba(26,160,189,0.07); border-left: 3px solid var(--petroleo-light);
-      border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 28px 0;
-      font-size: 0.98rem; line-height: 1.8; color: var(--marfil);
-    }
-    .sht {
-      display: flex; align-items: center; justify-content: center; gap: 10px;
-      flex-wrap: wrap; margin: 36px 0;
-    }
-    .sht-chip {
-      font-family: 'Playfair Display', serif; font-weight: 700;
-      font-size: 1.1rem; letter-spacing: 0.06em;
-      padding: 12px 26px; border-radius: 40px;
-      border: 1px solid rgba(212,175,55,0.3); color: var(--texto-muted);
-    }
-    .sht-chip.on { background: rgba(212,175,55,0.14); border-color: var(--oro); color: var(--oro); box-shadow: 0 0 24px var(--glow-oro); }
-    .sht-arrow { color: var(--oro); font-size: 1.2rem; }
-    .historia-steps { list-style: none; margin: 8px 0 28px; display: flex; flex-direction: column; gap: 14px; }
-    .historia-steps li {
-      display: flex; align-items: flex-start; gap: 16px;
-      background: rgba(212,175,55,0.05); border: 1px solid rgba(212,175,55,0.15);
-      border-radius: 14px; padding: 16px 20px;
-      font-size: 0.9rem; color: var(--texto-muted); line-height: 1.6;
-    }
-    .historia-steps li b { color: var(--marfil); }
-    .historia-steps .num {
-      font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700;
-      color: var(--oro); line-height: 1; flex-shrink: 0; width: 24px;
-    }
-    .historia-cta { text-align: center; margin-top: 40px; }
-
-    #quien-soy { background: linear-gradient(180deg, var(--verde), rgba(15,92,110,0.12)); }
-    .quien-grid { display: grid; grid-template-columns: 380px 1fr; gap: 56px; align-items: start; }
-    .quien-photo { border-radius: 20px; overflow: hidden; border: 1px solid rgba(212,175,55,0.25); box-shadow: 0 20px 60px rgba(0,0,0,0.45); position: sticky; top: 104px; }
-    .quien-photo img { width: 100%; display: block; }
-    .quien-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(6,18,14,0.55), transparent 55%); }
-    .quien-body p { font-size: 0.95rem; line-height: 1.9; color: var(--texto-muted); margin-bottom: 18px; }
-    .quien-body strong { color: var(--marfil); }
-    .quien-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-    .quien-tag {
-      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
-      padding: 7px 16px; border-radius: 40px;
-      background: rgba(212,175,55,0.1); border: 1px solid rgba(212,175,55,0.28); color: var(--oro);
-    }
-    @media (max-width: 860px) {
-      .quien-grid { grid-template-columns: 1fr; gap: 32px; }
-      .quien-photo { max-width: 360px; margin: 0 auto; }
-    }
-    /* fix overflow móvil del flujo 01·02·03 */
-    @media (max-width: 420px) {
-      .ecosistema-flujo { gap: 6px; }
-      .flujo-step { padding: 9px 12px; }
-      .flujo-num { font-size: 1.2rem; }
-      .flujo-label { font-size: 0.6rem; letter-spacing: 0.08em; }
-      .sht-chip { padding: 10px 18px; font-size: 1rem; }
-    }
-  </style>
-
-  <section id="historia">
-    <div class="section-inner">
-      <div class="historia-wrap">
-        <div class="historia-head">
-          <div class="section-tag reveal" style="justify-content:center;">Mi historia</div>
-          <h2 class="section-title reveal reveal-delay-1">
-            Hoy te quiero<br/><span class="italic gold">contar algo</span>
-          </h2>
-          <div class="gold-divider gold-divider-center"></div>
-          <p class="historia-lead reveal reveal-delay-2">
-            Hace 7 años, recién cumplidos los 40, estaba en una búsqueda: un cambio, un desafío, la necesidad de lograr algo grande. Sentía que en la vida hay algo más que ir a trabajar y tener una rutina.
-          </p>
-        </div>
-
-        <div class="historia-body reveal reveal-delay-2">
-          <p>Tal vez hoy te pase lo mismo y te sientas identificado con esa búsqueda. Si estás acá, es porque sos un <strong>buscador</strong>. Y como dice la frase, el que busca encuentra. Lo que descubrí tiene que ver con un proceso de transformación personal.</p>
-
-          <p>Lo que nos pasa a la mayoría es que queremos tener algo y hacemos lo que sea para lograrlo. Pero desconocemos ciertas <strong>leyes universales</strong>, tan válidas como la ley de la gravedad: funcionan aunque no las entendamos o las ignoremos.</p>
-
-          <div class="historia-q">
-            ¿Qué es lo que hoy querés en tu vida? La mayoría responde: <strong>más tiempo y más dinero</strong>. Pero todos tenemos durante el día la misma cantidad de tiempo. Lo que realmente querés es tiempo <em>de calidad</em> para vos y tu familia. Y el dinero, cuanto más lo perseguís, más se te escapa. Eso es un principio.
-          </div>
-
-          <p>Lo que aprendí es que, para tener, primero hay que <strong>SER</strong>. El orden correcto es:</p>
-
-          <div class="sht reveal">
-            <span class="sht-chip on">SER</span>
-            <span class="sht-arrow">→</span>
-            <span class="sht-chip">HACER</span>
-            <span class="sht-arrow">→</span>
-            <span class="sht-chip">TENER</span>
-          </div>
-
-          <p>El SER es la clave. El mundo es un espejo de tu interior: te devuelve lo que das y atraés lo que sos. Por eso te invito a preguntarte: <strong>¿estás viviendo la vida que querés? ¿Lo que hacés hoy te lleva a la vida que soñás?</strong></p>
-
-          <p>Tenemos una sola vida y transitamos un camino. Lo bueno es que podés <strong>elegir</strong> el que te lleve a la vida que querés. Para eso necesitás tres cosas:</p>
-
-          <ol class="historia-steps">
-            <li><span class="num">1</span><div><b>Saber y elegir</b> qué camino te lleva a lo que querés.</div></li>
-            <li><span class="num">2</span><div>Tener un <b>vehículo</b> que te lleve.</div></li>
-            <li><span class="num">3</span><div>Contar con <b>herramientas y guías</b>.</div></li>
-          </ol>
-
-          <p>El camino puede ser el mismo que hoy seguís, podés ajustar el rumbo o tomar uno nuevo: esa elección es tuya. <strong>Yo te muestro el vehículo y te doy las herramientas y los guías.</strong> Tu tarea es usarlos para transformar tu mente —y con ella, tu SER— y mantenerte en el camino <strong>haciendo</strong> mientras aprendés a manejarlo.</p>
-
-          <p>El vehículo ya está probado: muchos ya cambiaron su forma de vivir usando este vehículo, las herramientas y dejándose enseñar por guías que recorrieron el mismo camino. Te invito a descubrir que existe <strong>otra forma de vivir</strong>: disfrutando el proceso, paso a paso.</p>
-        </div>
-
-        <div class="historia-cta reveal">
-          <a href="https://wa.me/5492996335329" target="_blank" rel="noopener" class="btn-tienda">
-            <span>Quiero descubrir el camino</span>
-            <span>→</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- QUIÉN SOY -->
-  <section id="quien-soy">
-    <div class="section-inner">
-      <div class="quien-grid">
-        <div class="quien-photo reveal">
-          <img src="assets/hernan-perfil.webp" alt="Hernán Alejandro Venegas Lagos — fundador de Yo Soy C.H.A.R.C.O." loading="lazy" decoding="async" />
-        </div>
-        <div class="reveal reveal-delay-1">
-          <div class="section-tag">Quién soy</div>
-          <h2 class="section-title" style="font-size:clamp(1.8rem,3.4vw,2.6rem);">
-            Mi nombre es <span class="italic gold">Hernán Alejandro<br/>Venegas Lagos</span>
-          </h2>
-          <div class="gold-divider"></div>
-          <div class="quien-body">
-            <p>Soy ingeniero civil, emprendedor, networker y creador de proyectos. Pero, por sobre todo, soy una persona convencida de que cuando uno cambia su manera de pensar, también cambia su manera de vivir.</p>
-            <p>Durante años busqué unir distintos mundos: la ingeniería, los negocios, la lectura, el liderazgo, la espiritualidad y el crecimiento personal. Porque creo que el verdadero desarrollo no se trata solo de ganar más, sino de <strong>crecer con propósito</strong>, construir mejores vínculos y dejar una huella positiva en las personas.</p>
-            <p>Soy fundador de <strong>Yo Soy C.H.A.R.C.O.</strong>, una marca que representa consciencia, hábitos, acción, resultados, congruencia y oportunidad. Para mí, CHARCO no es solo un nombre: es una forma de mirar la vida, de transformar dificultades en aprendizaje y de convertir ideas en caminos reales de crecimiento.</p>
-            <p>Mi misión es <strong>conectar personas, proyectos y oportunidades</strong>. Ayudar a otros a descubrir su potencial, tomar acción y construir una vida con más libertad, más valores y más propósito.</p>
-            <p>Creo en el poder de la palabra, en el valor de los libros, en la fuerza de los equipos y en la responsabilidad de dejar un legado. Especialmente para mi hijo, para mi familia y para todos los que sienten que todavía pueden hacer algo más grande con su vida.</p>
-          </div>
-          <div class="quien-tags">
-            <span class="quien-tag">Ingeniero civil</span>
-            <span class="quien-tag">Emprendedor</span>
-            <span class="quien-tag">Networker</span>
-            <span class="quien-tag">Creador de proyectos</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- NEGOCIO -->
-  <section id="negocio">
-    <div class="section-inner">
-      <div class="negocio-header">
-        <div class="section-tag reveal" style="justify-content:center;">El Ecosistema</div>
-        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">
-          Un sistema de <span class="italic gold">tres vehículos</span>,<br/>un solo destino: tu libertad
-        </h2>
-        <p style="text-align:center;font-size:0.9rem;color:var(--texto-muted);max-width:560px;margin:0 auto 16px;" class="reveal reveal-delay-2">
-          Tres vehículos. Uno solo no alcanza, los tres juntos se complementan. El libro abre la puerta, Amway aporta la recompra mensual, y la red es donde se construye el equipo.
-        </p>
-        <div class="gold-divider gold-divider-center"></div>
-      </div>
-
-      <!-- Flecha del flujo -->
-      <div class="ecosistema-flujo reveal">
-        <div class="flujo-step">
-          <div class="flujo-num">01</div>
-          <div class="flujo-label">Gancho</div>
-        </div>
-        <div class="flujo-arrow">→</div>
-        <div class="flujo-step">
-          <div class="flujo-num">02</div>
-          <div class="flujo-label">Rentabilidad</div>
-        </div>
-        <div class="flujo-arrow">→</div>
-        <div class="flujo-step">
-          <div class="flujo-num">03</div>
-          <div class="flujo-label">Libertad</div>
-        </div>
-      </div>
-
-      <div class="negocio-grid">
-        <div class="negocio-card reveal reveal-delay-1">
-          <div class="negocio-card-header" style="background:linear-gradient(135deg,rgba(212,175,55,0.12),transparent);">
-            <span class="negocio-step">Front-End · Gancho</span>
-            <span class="negocio-icon">📚</span>
-            <div class="negocio-title">Charco Libros</div>
-            <div style="font-size:0.72rem;color:var(--petroleo);font-weight:600;margin-top:-8px;margin-bottom:12px;letter-spacing:0.05em;">charcolibros.empretienda.com.ar</div>
-          </div>
-          <p class="negocio-desc">Libros nuevos y usados. Liderazgo, finanzas, mentalidad, cultura general. El que compra un libro ya entró al sistema — aunque todavía no lo sepa.</p>
-          <ul class="negocio-items">
-            <li>Liderazgo y gestión de equipos</li>
-            <li>Finanzas personales y libertad</li>
-            <li>Mentalidad y reprogramación</li>
-            <li>Cultura General · Historia · Arte</li>
-            <li>Cuadros originales de autor</li>
-          </ul>
-          <a href="https://charcolibros.empretienda.com.ar" target="_blank" rel="noopener"
-            style="display:inline-block;margin-top:16px;padding:10px 18px;background:rgba(212,175,55,0.12);border:1px solid rgba(212,175,55,0.3);border-radius:8px;font-size:0.73rem;font-weight:700;color:var(--oro);text-decoration:none;letter-spacing:0.08em;transition:all 0.25s;"
-            onmouseover="this.style.background='rgba(212,175,55,0.2)'" onmouseout="this.style.background='rgba(212,175,55,0.12)'">
-            Ver tienda →
-          </a>
-        </div>
-
-        <div class="negocio-card reveal reveal-delay-2">
-          <div class="negocio-card-header" style="background:linear-gradient(135deg,rgba(15,92,110,0.15),transparent);">
-            <span class="negocio-step">Back-End · Rentabilidad</span>
-            <span class="negocio-icon">🌿</span>
-            <div class="negocio-title">Amway — Salud, Bienestar y Medio Ambiente</div>
-            <div style="font-size:0.72rem;color:rgba(212,175,55,0.7);font-weight:600;margin-top:-8px;margin-bottom:12px;letter-spacing:0.05em;">Salud · Bienestar · Medio Ambiente</div>
-          </div>
-          <p class="negocio-desc">Lo que Hernán usa en su propia casa. Nutrición funcional y productos ecológicos de Amway. El cliente recompra cada mes — sin que vos tengas que salir a buscarlo.</p>
-          <ul class="negocio-items">
-            <li>Suplementos y nutrición funcional</li>
-            <li>Productos de hogar ecológicos</li>
-            <li>Envío directo de la multinacional</li>
-            <li>Clientes que recompran mes a mes</li>
-            <li>Ingresos por recompra con stock apalancado</li>
-          </ul>
-          <a href="https://www.amway.com.ar/Amway.Page/ThePage.aspx?Tienda=AlejandroHernanLagosVenegas" target="_blank" rel="noopener"
-            style="display:inline-block;margin-top:16px;padding:10px 18px;background:rgba(212,175,55,0.12);border:1px solid rgba(212,175,55,0.3);border-radius:8px;font-size:0.73rem;font-weight:700;color:var(--oro);text-decoration:none;letter-spacing:0.08em;transition:all 0.25s;"
-            onmouseover="this.style.background='rgba(212,175,55,0.2)'" onmouseout="this.style.background='rgba(212,175,55,0.12)'">
-            Ver tienda →
-          </a>
-        </div>
-
-        <div class="negocio-card reveal reveal-delay-3">
-          <div class="negocio-card-header" style="background:linear-gradient(135deg,rgba(212,175,55,0.08),transparent);">
-            <span class="negocio-step">High-Ticket · Libertad</span>
-            <span class="negocio-icon">🌎</span>
-            <div class="negocio-title">Red de Socios</div>
-            <div style="font-size:0.72rem;color:rgba(212,175,55,0.7);font-weight:600;margin-top:-8px;margin-bottom:12px;letter-spacing:0.05em;">Sistema · Equipo · Trabajo en red</div>
-          </div>
-          <p class="negocio-desc">El nivel que cambia todo. Construís tu red de distribución y cada socio que entra multiplica lo que ya tenés construido. Vos no trabajás el doble — el sistema sí.</p>
-          <ul class="negocio-items">
-            <li>Mentoría directa de Hernán</li>
-            <li>Sistema probado de mercadeo en red</li>
-            <li>Tu propia red de distribución</li>
-            <li>Construís tu equipo propio</li>
-            <li>Sin límite de escala</li>
-          </ul>
-          <a href="https://wa.me/5492996335329" target="_blank" rel="noopener"
-            style="display:block;margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,rgba(212,175,55,0.15),rgba(212,175,55,0.08));border:1px solid rgba(212,175,55,0.35);border-radius:8px;text-align:center;text-decoration:none;transition:all 0.25s;"
-            onmouseover="this.style.background='rgba(212,175,55,0.22)'" onmouseout="this.style.background='linear-gradient(135deg,rgba(212,175,55,0.15),rgba(212,175,55,0.08))'">
-            <div style="font-size:0.78rem;font-weight:800;color:var(--oro);letter-spacing:0.08em;text-transform:uppercase;">Contactame y te cuento cómo se hace →</div>
-          </a>
-        </div>
-      </div>
-
-      <!-- Resumen del flujo en palabras -->
-      <div class="ecosistema-resumen reveal" style="margin-top:48px;">
-        <div class="resumen-item">
-          <span class="resumen-icon">📚</span>
-          <div>
-            <div class="resumen-title">Libro en mano</div>
-            <div class="resumen-desc">El cliente entra por el conocimiento</div>
-          </div>
-        </div>
-        <div class="resumen-flecha">→</div>
-        <div class="resumen-item">
-          <span class="resumen-icon">🌿</span>
-          <div>
-            <div class="resumen-title">Salud en el cuerpo</div>
-            <div class="resumen-desc">Se convierte en cliente de salud</div>
-          </div>
-        </div>
-        <div class="resumen-flecha">→</div>
-        <div class="resumen-item">
-          <span class="resumen-icon">🌎</span>
-          <div>
-            <div class="resumen-title">Sistema en marcha</div>
-            <div class="resumen-desc">Decide construir su propia libertad</div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- VIDEO PLAN -->
-  <section id="video-plan" style="padding:80px 0;background:linear-gradient(180deg,rgba(11,61,46,0.0),rgba(11,61,46,0.4),rgba(11,61,46,0.0));">
-    <div class="section-inner">
-      <div style="text-align:center;margin-bottom:40px;">
-        <div class="section-tag reveal" style="justify-content:center;">El Plan Completo</div>
-        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">
-          Escuchá el sistema<br/><span class="italic gold">de la voz de Hernán</span>
-        </h2>
-        <p style="font-size:0.88rem;color:var(--texto-muted);max-width:520px;margin:16px auto 0;line-height:1.7;" class="reveal reveal-delay-2">
-          El plan completo, explicado por Hernán sin filtros: cómo funciona cada vehículo, cómo empezar y qué esperar en el camino.
-        </p>
-        <div class="gold-divider gold-divider-center"></div>
-      </div>
-
-      <!-- REPRODUCTOR CHARCO — YouTube embebido SIN escape clicable.
-           iframe con pointer-events:none + capa-guardia que captura todos los clics.
-           Controles propios vía YouTube IFrame API. -->
-      <style>
-        .cv-wrap { max-width: 820px; margin: 0 auto; }
-        .cv-shell {
-          position: relative; aspect-ratio: 16 / 9; border-radius: 16px;
-          overflow: hidden; border: 1px solid rgba(212,175,55,0.28);
-          box-shadow: 0 20px 60px rgba(0,0,0,0.5); background: #06140f;
-        }
-        /* el iframe de YouTube NUNCA recibe clics → imposible tocar logo/título/sugeridos.
-           Patrón facade: el iframe solo se inyecta al hacer play; en idle se ve la miniatura propia. */
-        #cv-player, #cv-player iframe {
-          position: absolute; inset: 0; width: 100% !important; height: 100% !important;
-          border: 0; pointer-events: none;
-        }
-        .cv-thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: opacity .4s; }
-        .cv-shell.cv-started .cv-thumb { opacity: 0; pointer-events: none; }
-        /* máscaras cinematográficas: solo al reproducir, tapan la chrome de YouTube (título, logo, link) */
-        .cv-topmask {
-          position: absolute; top: 0; left: 0; right: 0; height: 88px; z-index: 2;
-          background: linear-gradient(180deg, rgba(6,20,15,1) 0%, rgba(6,20,15,1) 48%, rgba(6,20,15,0) 100%);
-          pointer-events: none; opacity: 0; transition: opacity .3s;
-        }
-        .cv-botmask {
-          position: absolute; bottom: 0; left: 0; right: 0; height: 76px; z-index: 2;
-          background: linear-gradient(0deg, rgba(6,20,15,1) 0%, rgba(6,20,15,0.98) 42%, rgba(6,20,15,0) 100%);
-          pointer-events: none; opacity: 0; transition: opacity .3s;
-        }
-        .cv-shell.cv-started .cv-topmask, .cv-shell.cv-started .cv-botmask { opacity: 1; }
-        /* capa-guardia: captura TODOS los clics, nada pasa al iframe */
-        .cv-guard { position: absolute; inset: 0; z-index: 3; cursor: pointer; }
-        .cv-bigplay {
-          position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
-          width: 86px; height: 86px; border-radius: 50%;
-          background: rgba(11,61,46,0.55); border: 1.5px solid rgba(212,175,55,0.7);
-          color: var(--oro); display: flex; align-items: center; justify-content: center;
-          cursor: pointer; transition: all .25s; backdrop-filter: blur(2px); z-index: 4;
-          box-shadow: 0 8px 32px rgba(0,0,0,0.5);
-        }
-        .cv-bigplay:hover { background: rgba(11,61,46,0.78); border-color: var(--oro); transform: translate(-50%,-50%) scale(1.06); }
-        .cv-shell.cv-playing .cv-bigplay, .cv-shell.cv-loading .cv-bigplay { opacity: 0; pointer-events: none; }
-        .cv-spinner {
-          position: absolute; top: 50%; left: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; z-index: 4;
-          border: 3px solid rgba(212,175,55,0.25); border-top-color: var(--oro); border-radius: 50%;
-          opacity: 0; pointer-events: none; animation: cv-spin .9s linear infinite;
-        }
-        .cv-shell.cv-loading .cv-spinner { opacity: 1; }
-        @keyframes cv-spin { to { transform: rotate(360deg); } }
-        /* barra de controles propia */
-        .cv-bar {
-          position: absolute; left: 0; right: 0; bottom: 0; z-index: 5;
-          display: flex; align-items: center; gap: 12px; padding: 12px 16px 14px;
-          background: linear-gradient(0deg, rgba(6,20,15,0.94), rgba(6,20,15,0));
-          opacity: 0; pointer-events: none; transform: translateY(6px); transition: all .25s;
-        }
-        .cv-shell.cv-playing:hover .cv-bar,
-        .cv-shell.cv-paused .cv-bar { opacity: 1; pointer-events: auto; transform: none; }
-        .cv-btn {
-          background: none; border: 0; color: var(--marfil); cursor: pointer; padding: 4px;
-          display: flex; align-items: center; opacity: 0.92; transition: color .2s, opacity .2s;
-        }
-        .cv-btn:hover { color: var(--oro); opacity: 1; }
-        .cv-seek { position: relative; flex: 1; height: 5px; border-radius: 3px; background: rgba(248,245,236,0.16); cursor: pointer; }
-        .cv-seek-buffer { position: absolute; left: 0; top: 0; height: 100%; border-radius: 3px; background: rgba(248,245,236,0.28); width: 0; }
-        .cv-seek-fill { position: absolute; left: 0; top: 0; height: 100%; border-radius: 3px; background: var(--oro); width: 0; }
-        .cv-seek-knob { position: absolute; top: 50%; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--oro); transform: translate(-50%,-50%); box-shadow: 0 0 0 3px rgba(212,175,55,0.25); opacity: 0; transition: opacity .2s; }
-        .cv-seek:hover .cv-seek-knob, .cv-shell.cv-paused .cv-seek-knob { opacity: 1; }
-        .cv-time { font-size: 0.72rem; color: var(--texto-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-        @media (max-width: 520px) { .cv-bar { gap: 8px; padding: 8px 10px 10px; } .cv-time { font-size: 0.66rem; } .cv-bigplay { width: 64px; height: 64px; } }
-      </style>
-      <div class="cv-wrap reveal reveal-delay-2">
-        <div class="cv-shell cv-idle" id="cvShell">
-          <div id="cv-player"></div>
-          <img class="cv-thumb" id="cvThumb" alt="El Plan Completo — Yo Soy C.H.A.R.C.O." loading="lazy"
-            src="https://i.ytimg.com/vi/nd31U1-Gi5s/maxresdefault.jpg"
-            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nd31U1-Gi5s/hqdefault.jpg';" />
-          <div class="cv-topmask"></div>
-          <div class="cv-botmask"></div>
-          <div class="cv-spinner"></div>
-          <div class="cv-guard" id="cvGuard">
-            <button class="cv-bigplay" id="cvBigPlay" aria-label="Reproducir">
-              <svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5v14l11-7L8 5z" fill="currentColor"/></svg>
-            </button>
-            <div class="cv-bar">
-              <button class="cv-btn" id="cvPlay" aria-label="Reproducir o pausar">
-                <svg class="cv-ic-play" viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7L8 5z" fill="currentColor"/></svg>
-                <svg class="cv-ic-pause" viewBox="0 0 24 24" width="18" height="18" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>
-              </button>
-              <div class="cv-seek" id="cvSeek">
-                <div class="cv-seek-buffer" id="cvBuffer"></div>
-                <div class="cv-seek-fill" id="cvFill"></div>
-                <div class="cv-seek-knob" id="cvKnob"></div>
-              </div>
-              <span class="cv-time" id="cvTime">0:00 / --:--</span>
-              <button class="cv-btn" id="cvMute" aria-label="Silenciar">
-                <svg class="cv-ic-vol" viewBox="0 0 24 24" width="18" height="18"><path d="M3 9v6h4l5 5V4L7 9H3z" fill="currentColor"/><path d="M16 8a4 4 0 010 8" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>
-                <svg class="cv-ic-muted" viewBox="0 0 24 24" width="18" height="18" style="display:none"><path d="M3 9v6h4l5 5V4L7 9H3z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-        <div style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;">
-          <span style="font-size:0.73rem;color:var(--texto-muted);letter-spacing:0.08em;">⏱ 23 min · Plan completo</span>
-          <span style="font-size:0.73rem;color:var(--texto-muted);">·</span>
-          <a href="https://wa.me/5492996335329" target="_blank" rel="noopener" style="font-size:0.73rem;font-weight:700;color:var(--oro);text-decoration:none;letter-spacing:0.08em;">¿Tenés preguntas? Escribime →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRODUCTOS -->
-  <section id="productos">
-    <div class="section-inner">
-      <div class="productos-header">
-        <div class="section-tag reveal" style="justify-content:center;">La Tienda</div>
-        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">
-          Libros, Cuadros y <span class="italic gold">Sistemas de Vida</span>
-        </h2>
-        <p style="text-align:center; font-size:0.9rem; color:var(--texto-muted); max-width:600px; margin:0 auto 40px;" class="reveal reveal-delay-2">
-          Todo lo que encontrás en Charco Libros tiene una intención: expandir tu mente, nutrir tu cuerpo y construir tu libertad.
-        </p>
-        <div class="gold-divider gold-divider-center"></div>
-      </div>
-
-      <!-- Banner sistema — full width -->
-      <a href="https://charcolibros.empretienda.com.ar" target="_blank" rel="noopener" class="banner-sistema reveal reveal-delay-1" style="margin-bottom:40px;">
-        <img loading="lazy" decoding="async" src="assets/tienda/banner-4.webp" alt="Más que libros, un sistema — Charco Libros" />
-        <div class="banner-sistema-cta">
-          <span>Ir a la tienda completa</span>
-          <span class="arrow">→</span>
-        </div>
+<!-- ECOSISTEMA EN UNA MIRADA -->
+<section class="mirada" id="mirada">
+  
+  <div class="wrap">
+    <div class="eyebrow reveal" style="display:inline-block">En una mirada</div>
+    <h2 class="reveal">Tres espacios, un mismo camino</h2>
+    <p class="sub reveal">No es una tienda más ni un vendedor más. Es un sistema para que crezcas de adentro hacia afuera: primero la cabeza, después el cuerpo, después la red que te acompaña.</p>
+    <div class="doors">
+      <a href="#libros" class="door reveal">
+        <div class="num">01</div>
+        <h3>Leé</h3>
+        <p>Libros nuevos y usados de liderazgo, finanzas y mentalidad. El primer paso para despertar.</p>
+        <span class="go">Charco Libros →</span>
       </a>
-
-      <div class="productos-layout">
-        <!-- Libros destacados -->
-        <div>
-          <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.18em; color:var(--oro); margin-bottom:20px;" class="reveal">📚 Libros Disponibles</div>
-          <div class="productos-grid">
-            <div class="producto-card reveal reveal-delay-1">
-              <div class="producto-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/libro-piense-rico.webp" alt="Piense y Hágase Rico — Napoleon Hill" />
-                <span class="producto-badge">Clásico</span>
-              </div>
-              <div class="producto-info">
-                <div class="producto-cat">Liderazgo</div>
-                <div class="producto-name">Piense y Hágase Rico</div>
-              </div>
-            </div>
-            <div class="producto-card reveal reveal-delay-2">
-              <div class="producto-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/libro-secretos-millonaria.webp" alt="Los Secretos de la Mente Millonaria — T. Harv Eker" />
-                <span class="producto-badge">Best Seller</span>
-              </div>
-              <div class="producto-info">
-                <div class="producto-cat">Negocios</div>
-                <div class="producto-name">Secretos de la Mente Millonaria</div>
-              </div>
-            </div>
-            <div class="producto-card reveal reveal-delay-3">
-              <div class="producto-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-09.webp" alt="El Aviso" />
-                <span class="producto-badge">Disponible</span>
-              </div>
-              <div class="producto-info">
-                <div class="producto-cat">Ficción</div>
-                <div class="producto-name">El Aviso</div>
-              </div>
-            </div>
-            <div class="producto-card reveal reveal-delay-1">
-              <div class="producto-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-10.webp" alt="Humberto Ligaluppi" />
-                <span class="producto-badge">Biografía</span>
-              </div>
-              <div class="producto-info">
-                <div class="producto-cat">Historia</div>
-                <div class="producto-name">H.A. Ligaluppi</div>
-              </div>
-            </div>
-            <div class="producto-card reveal reveal-delay-2">
-              <div class="producto-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-05.webp" alt="Los Cuentos de Tina" />
-                <span class="producto-badge">Infantil</span>
-              </div>
-              <div class="producto-info">
-                <div class="producto-cat">Infantil</div>
-                <div class="producto-name">Cuentos de Tina</div>
-              </div>
-            </div>
-            <div class="producto-card reveal reveal-delay-3">
-              <div class="producto-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-12.webp" alt="Poéticas del Sur" />
-                <span class="producto-badge">Poesía</span>
-              </div>
-              <div class="producto-info">
-                <div class="producto-cat">Antología</div>
-                <div class="producto-name">Poéticas del Sur</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Cuadros Originales -->
-        <div>
-          <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.18em; color:var(--oro); margin-bottom:20px;" class="reveal">🎨 Cuadros Originales</div>
-          <div class="cuadros-grid">
-            <div class="cuadro-card reveal reveal-delay-1">
-              <div class="cuadro-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-03.webp" alt="Mariposa en el agua — el charco" />
-              </div>
-              <div class="cuadro-info">
-                <div class="cuadro-cat">Arte Original</div>
-                <div class="cuadro-name">El Charco</div>
-              </div>
-            </div>
-            <div class="cuadro-card reveal reveal-delay-2">
-              <div class="cuadro-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-02.webp" alt="Manzana vida — salud" />
-              </div>
-              <div class="cuadro-info">
-                <div class="cuadro-cat">Arte Original</div>
-                <div class="cuadro-name">Vida Natural</div>
-              </div>
-            </div>
-            <div class="cuadro-card reveal reveal-delay-3">
-              <div class="cuadro-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-01.webp" alt="Figura femenina" />
-              </div>
-              <div class="cuadro-info">
-                <div class="cuadro-cat">Arte Original</div>
-                <div class="cuadro-name">Movimiento</div>
-              </div>
-            </div>
-            <div class="cuadro-card reveal reveal-delay-4">
-              <div class="cuadro-img">
-                <img loading="lazy" decoding="async" src="assets/tienda/prod-04.webp" alt="Mente colorida" />
-              </div>
-              <div class="cuadro-info">
-                <div class="cuadro-cat">Arte Original</div>
-                <div class="cuadro-name">Consciencia</div>
-              </div>
-            </div>
-          </div>
-          <!-- Precios info -->
-          <div style="margin-top:20px; padding:18px 20px; background:rgba(212,175,55,0.07); border:1px solid rgba(212,175,55,0.2); border-radius:12px;" class="reveal reveal-delay-3">
-            <div style="font-size:0.72rem; color:var(--oro); font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:10px;">Condiciones de compra</div>
-            <div style="font-size:0.78rem; color:var(--texto-muted); line-height:1.8;">
-              💳 3 cuotas sin interés con tarjeta<br/>
-              💸 15% OFF — transferencia, efectivo o crypto<br/>
-              🚚 Envío GRATIS en Plottier y Neuquén Capital<br/>
-              📦 Envíos nacionales por Correo Argentino
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="productos-cta-wrap reveal">
-        <a href="https://charcolibros.empretienda.com.ar" target="_blank" rel="noopener" class="btn-tienda">
-          <span>Ver catálogo completo</span>
-          <span>→</span>
-        </a>
-      </div>
+      <a href="#bienestar" class="door reveal">
+        <div class="num">02</div>
+        <h3>Transformate</h3>
+        <p>Hábitos y productos de nutrición y cuidado para sostener la energía todos los días.</p>
+        <span class="go">Bienestar →</span>
+      </a>
+      <a href="#comunidad" class="door reveal">
+        <div class="num">03</div>
+        <h3>Sumate</h3>
+        <p>Una comunidad de personas que eligen crecer y acompañarse. El lugar donde no estás solo.</p>
+        <span class="go">La comunidad →</span>
+      </a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- METRICS -->
-  <section id="metricas">
-    <div class="section-inner">
-      <div class="metricas-header">
-        <div class="section-tag reveal" style="justify-content:center;">El Potencial</div>
-        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">
-          El sistema <span class="italic gold">en acción</span>
-        </h2>
-        <div class="gold-divider gold-divider-center"></div>
+<!-- ESPACIO 1: LIBROS -->
+<section class="espacio" id="libros">
+  
+  <div class="wrap">
+    <img src="/assets/charco/mosaico-lectura.webp" loading="lazy" decoding="async" alt="Libros Charco" class="reveal">
+    <div class="reveal">
+      <div class="eyebrow">01 · Charco Libros</div>
+      <h2>Empezá por la cabeza</h2>
+      <p>La tienda de libros que arranca todo. Títulos elegidos de liderazgo, finanzas personales, mentalidad y cultura general. Nuevos y usados, al precio que te conviene.</p>
+      <div class="chips">
+        <span class="chip">Envío gratis en Plottier y Neuquén Capital</span>
+        <span class="chip">3 cuotas sin interés</span>
+        <span class="chip">15% OFF en efectivo o transferencia</span>
       </div>
+      <a href="https://charcolibros.empretienda.com.ar" target="_blank" rel="noopener" class="btn btn-oro">Ver la tienda →</a>
+    </div>
+  </div>
+</section>
 
-      <div class="metricas-grid metricas-grid-3">
-        <div class="metrica-card reveal reveal-delay-1">
-          <span class="metrica-num">∞</span>
-          <span class="metrica-label">Potencial de Red</span>
-        </div>
-        <div class="metrica-card reveal reveal-delay-2">
-          <span class="metrica-num">∞</span>
-          <span class="metrica-label">Potencial de Ventas</span>
-        </div>
-        <div class="metrica-card reveal reveal-delay-3">
-          <span class="metrica-num">∞</span>
-          <span class="metrica-label">Onda Expansiva</span>
-        </div>
+<!-- ESPACIO 2: BIENESTAR (Amway, compliant) -->
+<section class="espacio rev alt" id="bienestar">
+  
+  <div class="wrap">
+    <img src="/assets/charco/mosaico-salud.webp" loading="lazy" decoding="async" alt="Bienestar y hábitos" class="reveal">
+    <div class="reveal">
+      <div class="eyebrow">02 · Hábitos & Bienestar</div>
+      <h2>Sostené la energía</h2>
+      <p>De nada sirve despertar la cabeza si el cuerpo no te acompaña. Productos de nutrición y cuidado del hogar para armar rutinas que se sostienen en el tiempo.</p>
+      <div class="chips">
+        <span class="chip">Nutrición</span>
+        <span class="chip">Cuidado del hogar</span>
+        <span class="chip">Acompañamiento personal</span>
       </div>
+      <a href="https://www.amway.com.ar/AlejandroHernanLagosVenegas" target="_blank" rel="noopener" class="btn btn-ghost">Conocé los productos →</a>
+      <p class="nota-amway">Hernán es Empresario Independiente Amway. Los productos de nutrición y hogar son de Amway; los resultados dependen de cada persona y no se garantizan.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- TESTIMONIO — removido hasta tener uno REAL de un socio (jul 2026). Re-agregar cuando Hernán lo envíe. -->
-
-  <!-- PAGOS Y LOGÍSTICA -->
-  <section id="pagos">
-    <div class="section-inner">
-      <div class="pagos-header">
-        <div class="section-tag reveal" style="justify-content:center;">Logística y Pagos</div>
-        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">
-          Fácil y <span class="italic gold">sin complicaciones</span>
-        </h2>
-        <div class="gold-divider gold-divider-center"></div>
+<!-- ESPACIO 3: COMUNIDAD -->
+<section class="espacio" id="comunidad">
+  
+  <div class="wrap">
+    <img src="/assets/charco/mosaico-equipo.webp" loading="lazy" decoding="async" alt="Comunidad Charco" class="reveal">
+    <div class="reveal">
+      <div class="eyebrow">03 · La comunidad</div>
+      <h2>No lo hagas solo</h2>
+      <p>Un grupo de personas que eligieron crecer y acompañarse. Lectura, hábitos y proyectos en común. Si querés formar parte, el primer paso es una charla.</p>
+      <div class="chips">
+        <span class="chip">Lectura</span>
+        <span class="chip">Hábitos</span>
+        <span class="chip">Acompañamiento</span>
       </div>
+      <a href="#sumate" class="btn btn-oro">Quiero sumarme →</a>
+    </div>
+  </div>
+</section>
 
-      <div class="pagos-grid">
-        <div class="pago-card reveal reveal-delay-1">
-          <span class="pago-icon">💳</span>
-          <div>
-            <div class="pago-title">3 cuotas sin interés</div>
-            <div class="pago-desc">Pagá con tarjeta de crédito en <span class="pago-highlight">3 cuotas sin interés</span>. Sin sorpresas, sin recargos.</div>
-          </div>
-        </div>
-        <div class="pago-card reveal reveal-delay-2">
-          <span class="pago-icon">💸</span>
-          <div>
-            <div class="pago-title">15% OFF al contado</div>
-            <div class="pago-desc">Transferencia, efectivo o crypto. <span class="pago-highlight">Descuento del 15%</span> en todos los productos.</div>
-          </div>
-        </div>
-        <div class="pago-card reveal reveal-delay-3">
-          <span class="pago-icon">🚚</span>
-          <div>
-            <div class="pago-title">Envío GRATIS en Plottier</div>
-            <div class="pago-desc">Envío gratuito en <span class="pago-highlight">Plottier y Neuquén Capital</span>. Punto de retiro: Zampa 2560, Plottier.</div>
-          </div>
-        </div>
-        <div class="pago-card reveal reveal-delay-4">
-          <span class="pago-icon">📦</span>
-          <div>
-            <div class="pago-title">Envío nacional</div>
-            <div class="pago-desc">Para el resto del país via <span class="pago-highlight">Correo Argentino</span>. Amway hace envío directo a tu puerta.</div>
-          </div>
-        </div>
+<!-- QUIÉN SOY -->
+<section class="quien">
+  
+  <div class="wrap">
+    <img src="/assets/charco/hernan-perfil.webp" loading="lazy" decoding="async" alt="Hernán Alejandro Venegas Lagos" class="reveal">
+    <div class="reveal">
+      <div class="eyebrow">Quién está detrás</div>
+      <h2>Hernán Alejandro Venegas Lagos</h2>
+      <p class="sigla">Mentor de vida integral. <b>C</b>onsciencia · <b>H</b>ábitos · <b>A</b>cción · <b>R</b>esultados · <b>C</b>ongruencia · <b>O</b>portunidad.</p>
+      <p class="lema">«Salud, Mente y Libertad para el líder moderno.»</p>
+      <blockquote>“El negocio no es el fin. Es el medio para recuperar lo que importa: tiempo y salud para vivir mejor.”</blockquote>
+      <p>Papá, lector y emprendedor de Plottier. Dejó de perseguir clientes uno por uno para construir un sistema que acompaña a otros a crecer desde la cabeza, el cuerpo y la comunidad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EMBUDO / FORM -->
+<section class="embudo" id="sumate">
+  
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">El primer paso</div>
+      <h2>Contame qué buscás</h2>
+      <p style="color:var(--marfil-soft);max-width:40ch">Dejame tus datos y charlamos por WhatsApp. Sin compromiso: vemos juntos por dónde te conviene empezar.</p>
+      <ul class="steps">
+        <li><span class="dot">1</span><div>Dejás tus datos acá abajo (30 segundos).</div></li>
+        <li><span class="dot">2</span><div>Se abre WhatsApp con tu mensaje listo para mandarme.</div></li>
+        <li><span class="dot">3</span><div>Charlamos y elegís: libros, bienestar o comunidad.</div></li>
+      </ul>
+    </div>
+    <form class="card-form reveal" id="form-lead" onsubmit="return enviar(event)">
+      <h3>Escribime</h3>
+      <p class="fine">Te abro WhatsApp con tu mensaje listo para mandarme. Tus datos no se comparten.</p>
+      <div class="field"><label for="f-nombre">Tu nombre</label><input id="f-nombre" name="nombre" required autocomplete="name" placeholder="Nombre y apellido"></div>
+      <div class="field"><label for="f-wa">Tu WhatsApp</label><input id="f-wa" name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="Ej: 299 5 123456"></div>
+      <div class="field"><label for="f-interes">¿Qué te interesa más?</label>
+        <select id="f-interes" name="interes" required>
+          <option value="">Elegí una opción</option>
+          <option>Libros</option>
+          <option>Bienestar y hábitos</option>
+          <option>Sumarme a la comunidad</option>
+          <option>Todavía no sé, quiero que me cuentes</option>
+        </select>
       </div>
+      <input name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <button class="btn btn-oro" type="submit">Quiero que me escribas →</button>
+      <div class="ok-msg" id="ok">✓ ¡Listo! Se abrió WhatsApp con tu mensaje para Hernán.</div>
+    </form>
+  </div>
+</section>
+
+<!-- BACK-OFFICE NOTE -->
+<div class="backoffice">
+  <span class="pill">🔒 En la versión final, cada contacto queda guardado y lo ves en tu panel, entrando con Google.</span>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+  <div class="grid">
+    <div>
+      <img src="/assets/charco/logo-charco-web.webp" alt="Yo Soy Charco">
+      <p style="color:var(--marfil-soft);max-width:34ch">Salud, mente y libertad para el líder moderno. Plottier, Neuquén.</p>
     </div>
-  </section>
-
-  <!-- CONTACTO -->
-  <section id="contacto">
-    <div class="section-inner">
-      <div class="contacto-inner">
-        <div>
-          <div class="section-tag reveal">Conectar</div>
-          <h2 class="section-title reveal reveal-delay-1">
-            ¿Listo para<br/><span class="italic gold">empezar tu sistema</span>?
-          </h2>
-          <div class="gold-divider"></div>
-          <p style="font-size:0.9rem; color:var(--texto-muted); line-height:1.7; margin-bottom:32px;" class="reveal reveal-delay-2">
-            Conectá con Hernán directamente. Sin filtros, sin bots. Si estás listo para construir tu sistema de salud, mente y libertad, este es el primer paso.
-          </p>
-
-          <div class="contacto-links">
-            <a href="https://wa.me/5492996335329" class="contacto-link reveal reveal-delay-2" target="_blank" rel="noopener">
-              <span class="contacto-link-icon">💬</span>
-              <div>
-                <div class="contacto-link-label">WhatsApp directo</div>
-                <div class="contacto-link-value">+54 9 299 633-5329</div>
-              </div>
-            </a>
-            <a href="https://www.instagram.com/hernanalejandrovenegaslagos" class="contacto-link reveal reveal-delay-3" target="_blank" rel="noopener">
-              <span class="contacto-link-icon">📸</span>
-              <div>
-                <div class="contacto-link-label">Instagram</div>
-                <div class="contacto-link-value">@hernanalejandrovenegaslagos</div>
-              </div>
-            </a>
-            <div class="contacto-link reveal reveal-delay-4" style="cursor:default;">
-              <span class="contacto-link-icon">📍</span>
-              <div>
-                <div class="contacto-link-label">Punto de retiro</div>
-                <div class="contacto-link-value">Zampa 2560, Plottier, Neuquén</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="contacto-form reveal reveal-delay-2">
-          <div class="form-title">Enviame un mensaje</div>
-          <form onsubmit="return handleForm(event)">
-            <div class="form-group">
-              <label>Nombre</label>
-              <input id="cf-nombre" type="text" placeholder="Tu nombre completo" required />
-            </div>
-            <div class="form-group">
-              <label>WhatsApp / Email</label>
-              <input id="cf-contacto" type="text" placeholder="¿Cómo te contacto?" required />
-            </div>
-            <div class="form-group">
-              <label>¿Qué te interesa?</label>
-              <select id="cf-interes">
-                <option>Quiero comprar un libro</option>
-                <option>Me interesa Amway</option>
-                <option>Quiero ser socio del sistema</option>
-                <option>Quiero conocer más sobre C.H.A.R.C.O.</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label>Mensaje</label>
-              <textarea id="cf-mensaje" placeholder="Contame qué buscás..."></textarea>
-            </div>
-            <button type="submit" class="btn-enviar">Enviar por WhatsApp →</button>
-          </form>
-        </div>
-      </div>
+    <div>
+      <h4>Explorá</h4>
+      <a href="#libros">Charco Libros</a>
+      <a href="#bienestar">Bienestar</a>
+      <a href="#comunidad">Comunidad</a>
+      <a href="#sumate">Escribime</a>
     </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-logo">
-      <img src="assets/logo-charco-web.webp" alt="Yo Soy C.H.A.R.C.O." loading="lazy" decoding="async" width="330" height="240" />
+    <div>
+      <h4>Contacto</h4>
+      <a href="https://wa.me/5492996335329" target="_blank" rel="noopener" class="btn btn-wa" style="padding:.55rem 1.1rem;display:inline-flex;margin-bottom:.8rem">WhatsApp</a>
+      <a href="https://instagram.com/hernanalejandrovenegaslagos" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Zampa+2560+Plottier+Neuquén" target="_blank" rel="noopener">Retiro: Zampa 2560, Plottier</a>
     </div>
-    <p class="footer-tagline">"Salud, Mente y Libertad para el líder moderno."</p>
-    <div class="footer-redes">
-      <a href="https://www.instagram.com/hernanalejandrovenegaslagos" class="footer-red" target="_blank" rel="noopener" title="Instagram">📸</a>
-      <a href="https://wa.me/5492996335329" class="footer-red" target="_blank" rel="noopener" title="WhatsApp">💬</a>
-    </div>
-    <p class="footer-copy">© 2026 Yo Soy C.H.A.R.C.O. — Hernán Alejandro Venegas Lagos · Plottier, Neuquén, Argentina</p>
-    <p class="footer-legal">
-      Hernán Alejandro Venegas Lagos es Empresario Independiente Amway. Yo Soy C.H.A.R.C.O. es una marca personal
-      independiente y no representa ni habla en nombre de Amway. Los resultados dependen del esfuerzo, la constancia
-      y la capacidad de cada persona; no se garantizan ingresos ni resultados de ningún tipo.
-    </p>
-  </footer>
+  </div>
+  <p class="disclaimer">
+    Yo Soy Charco · Hernán Venegas Lagos, Empresario Independiente Amway. Los productos de nutrición y cuidado del hogar son marcas de Amway. Los ingresos y resultados dependen del esfuerzo de cada persona y no se garantizan. Esta página no constituye una oferta de empleo ni de ingresos asegurados.
+    <br><br>Web hecha por <a href="https://amauta.cloud/servicios?via=hernan" target="_blank" rel="noopener" style="display:inline;color:var(--oro);font-weight:700">AMAUTA Cloud</a> · IA para que el negocio no dependa de vos.
+  </p>
+</div></footer>
 
-  <!-- WhatsApp Float -->
-  <a href="https://wa.me/5492996335329" class="wa-float" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+<script>
+// Reveal on scroll
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// Seguro: si el efecto no se dispara (navegador viejo, salto directo a una sección), lo que está en pantalla se muestra igual
+function mostrarVisibles(){document.querySelectorAll('.reveal:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')})}
+addEventListener('load',()=>setTimeout(mostrarVisibles,1200));let stv=0;addEventListener('scroll',()=>{clearTimeout(stv);stv=setTimeout(mostrarVisibles,120)},{passive:true});addEventListener('hashchange',()=>setTimeout(mostrarVisibles,700));
+// Form (maqueta: muestra el estado de éxito; en producción guarda en la base + abre WhatsApp)
+// Abre el WhatsApp de Hernán con el mensaje armado. Además, el contacto queda guardado en su panel.
+function enviar(e){
+  e.preventDefault();
+  const f=e.target, nombre=f.nombre.value.trim(), wa=f.whatsapp.value.trim(), interes=f.interes.value;
+  const texto='Hola Hernán, soy '+nombre+'. Me interesa: '+interes+'. Mi WhatsApp: '+wa+'. (Te escribo desde la web)';
+  window.open('https://wa.me/5492996335329?text='+encodeURIComponent(texto),'_blank','noopener');
+  // Queda guardada en su CRM (panel.yosoycharco.com → «Te escribieron desde la web»). Clave pública: solo puede dejar la consulta.
+  try{fetch('https://vjfmdqdasjyemxbrisdc.supabase.co/rest/v1/rpc/dejar_solicitud',{method:'POST',keepalive:true,
+    headers:{'Content-Type':'application/json',apikey:'sb_publishable_F7UQfsxwJMhfmk4aahwZUQ_d40bZYuj'},
+    body:JSON.stringify({p_nombre:nombre,p_whatsapp:wa,p_interes:interes,p_mensaje:'Desde la web',p_trampa:(f.sitio&&f.sitio.value)||''})}).catch(()=>{});}catch(_){}
+  document.getElementById('ok').style.display='block';
+  return false;
+}
+</script>
 
-  <script>
-    // Nav scroll
-    const nav = document.getElementById('nav');
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 60);
-    });
+<!-- ===== LOGO 3D: la gota, las ondas, el libro y la red se forman hasta ser el logo ===== -->
+<script src="/assets/charco/vendor/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"/assets/charco/vendor/three.module.min.js","three/addons/":"/assets/charco/vendor/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
-    // Reveal animation
-    const reveals = document.querySelectorAll('.reveal');
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.12 });
-    reveals.forEach(el => io.observe(el));
+const hero = document.getElementById('hero');
+const canvas = document.getElementById('logo3d');
+const copy = document.getElementById('heroCopy');
+const cap = document.getElementById('caption');
+const btn = document.getElementById('replay');
+const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MOBILE = matchMedia('(max-width: 820px)').matches;
+const Q = new URLSearchParams(location.search);
 
-    // Counter animation
-    function animateCounter(el, target, duration = 1500) {
-      const start = performance.now();
-      const update = (now) => {
-        const p = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.floor(eased * target).toLocaleString('es-AR');
-        if (p < 1) requestAnimationFrame(update);
-      };
-      requestAnimationFrame(update);
+/* Colores de la marca (Biblioteca de marca del cliente) */
+const ORO = 0xD4AF37, TEAL = 0x0F5C6E, FONDO = 0x061a12;
+
+let renderer = null;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
+catch (e) { renderer = null; }
+if (!renderer) { hero.classList.add('no-webgl'); copy.classList.add('show'); }
+else main();
+
+function main() {
+  renderer.setPixelRatio(Math.min(devicePixelRatio, MOBILE ? 1.5 : 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.0;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(FONDO);
+  scene.fog = new THREE.Fog(FONDO, 9, 19);
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+  const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 60);
+  const target = new THREE.Vector3(0, 0.55, 0);
+  const camStart = new THREE.Vector3(0, 3.9, 11.0);
+  const camEnd = new THREE.Vector3(0, 2.5, 7.7);
+  camera.position.copy(camStart);
+
+  /* Luces: cálida de frente, contraluz teal, una de barrido para el brillo final y otra para el impacto de la gota */
+  const key = new THREE.DirectionalLight(0xfff0cf, 1.6); key.position.set(3, 6, 4); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x29b3cf, 1.4); rim.position.set(-5, 2, -4); scene.add(rim);
+  const sweep = new THREE.PointLight(0xffe3a3, 0, 9, 1.6); sweep.position.set(-4, 2.2, 2.5); scene.add(sweep);
+  const splash = new THREE.PointLight(0x2fc3e0, 0, 5, 2); splash.position.set(0, 0.35, 0); scene.add(splash);
+
+  /* Materiales */
+  const gold = new THREE.MeshStandardMaterial({ color: ORO, metalness: 1, roughness: 0.24, envMapIntensity: 1.25 });
+  const page = new THREE.MeshStandardMaterial({ color: 0xE9C766, metalness: 0.82, roughness: 0.32, envMapIntensity: 1.1, side: THREE.DoubleSide });
+  const pageEdge = new THREE.MeshStandardMaterial({ color: 0xC99E35, metalness: 0.9, roughness: 0.36, side: THREE.DoubleSide });
+  const cover = new THREE.MeshStandardMaterial({ color: 0x9C7A22, metalness: 1, roughness: 0.3, side: THREE.DoubleSide });
+  const teal = new THREE.MeshStandardMaterial({ color: TEAL, emissive: TEAL, emissiveIntensity: 1.1, metalness: 0.5, roughness: 0.3 });
+  const nodeMat = new THREE.MeshStandardMaterial({ color: 0xFFE39A, emissive: 0xE0B640, emissiveIntensity: 2.2, metalness: 0.4, roughness: 0.3 });
+  const glass = new THREE.MeshStandardMaterial({ color: TEAL, emissive: 0x0a4654, emissiveIntensity: 0.9, metalness: 0.3, roughness: 0.12, transparent: true, opacity: 0, depthWrite: false });
+
+  const logo = new THREE.Group(); scene.add(logo);
+
+  /* Círculo horizontal: sirve para ondas, meridianos y paralelos (se dibuja de a poco con drawRange) */
+  class Circle extends THREE.Curve {
+    constructor(r) { super(); this.r = r; }
+    getPoint(t, o = new THREE.Vector3()) { const a = t * Math.PI * 2; return o.set(Math.cos(a) * this.r, 0, Math.sin(a) * this.r); }
+  }
+  const SEG = MOBILE ? 120 : 200;
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+  /* 1 · LAS ONDAS (el charco) */
+  const ripples = new THREE.Group(); logo.add(ripples);
+  const rings = [[1.75, 'g'], [2.12, 't'], [2.5, 'g'], [2.88, 't']].map(([r, k], i) => {
+    const m = (k === 'g' ? gold : teal).clone(); m.transparent = true; m.opacity = 0;
+    const mesh = new THREE.Mesh(new THREE.TubeGeometry(new Circle(r), SEG, k === 'g' ? 0.024 : 0.018, 10, true), m);
+    mesh.position.y = -0.02 - i * 0.006; ripples.add(mesh); return mesh;
+  });
+  const waveMat = new THREE.MeshBasicMaterial({ color: 0x2a9fb8, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false });
+  const wave = new THREE.Mesh(new THREE.TubeGeometry(new Circle(1), SEG, 0.012, 6, true), waveMat);
+  ripples.add(wave);
+
+  /* 2 · EL LIBRO abierto (hojas curvas con canto y tapa) */
+  const book = new THREE.Group(); logo.add(book);
+  const W = 1.5, D = 1.0;
+  function pageGeo(sign, lift) {
+    const g = new THREE.PlaneGeometry(W, D, MOBILE ? 32 : 56, 8);
+    g.rotateX(-Math.PI / 2); g.translate(W / 2, 0, 0);
+    const p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), z = p.getZ(i), t = x / W;
+      let y = 0.26 * Math.exp(-t * 5) + 0.12 * t * t - 0.03 * Math.sin(t * Math.PI) + lift;
+      y += 0.02 * Math.sin((z / D + 0.5) * Math.PI) * t;
+      p.setXYZ(i, x * sign, y, z);
     }
-
-    const counterIo = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          const target = parseInt(e.target.dataset.target);
-          if (!isNaN(target)) animateCounter(e.target, target);
-          counterIo.unobserve(e.target);
-        }
+    g.computeVertexNormals(); return g;
+  }
+  const CLOSED = Math.PI / 2 * 0.96;
+  const sides = [1, -1].map(sign => {
+    const grp = new THREE.Group(); book.add(grp);
+    [[page, 0, 1], [pageEdge, -0.03, 0.985], [page, -0.055, 0.97], [pageEdge, -0.08, 0.955], [cover, -0.115, 1.03]]
+      .forEach(([mat, dy, s], k) => {
+        const m = new THREE.Mesh(pageGeo(sign, dy), mat);
+        m.scale.set(s, 1, k === 4 ? 1.08 : 1); grp.add(m);
       });
-    }, { threshold: 0.5 });
-    document.querySelectorAll('[data-target]').forEach(el => counterIo.observe(el));
+    return grp;
+  });
+  const spine = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, D * 1.08, 16), gold);
+  spine.rotation.x = Math.PI / 2; spine.position.y = 0.15; book.add(spine);
 
-    // Parallax hero
-    window.addEventListener('scroll', () => {
-      const y = window.scrollY;
-      const heroParticles = document.querySelector('.hero-particles');
-      if (heroParticles) heroParticles.style.transform = `translateY(${y * 0.3}px)`;
-    }, { passive: true });
+  /* 3 · EL GLOBO reticular (la red): interior teal, meridianos y paralelos dorados, nodos que brillan y conexiones */
+  const R = 0.9, GY = 1.22;
+  const globe = new THREE.Group(); globe.position.y = GY; logo.add(globe);
+  const spin = new THREE.Group(); globe.add(spin);
+  const core = new THREE.Mesh(new THREE.SphereGeometry(R * 0.975, 64, 48), glass); spin.add(core);
+  const tubes = [];
+  function drawTube(r, tube) {
+    const geo = new THREE.TubeGeometry(new Circle(r), SEG, tube, 8, true);
+    const m = new THREE.Mesh(geo, gold); m.visible = false;
+    tubes.push({ m, d: { p: 0 }, total: geo.index.count }); return m;
+  }
+  for (let i = 0; i < 6; i++) {
+    const holder = new THREE.Group(); holder.rotation.y = i * Math.PI / 6; spin.add(holder);
+    const m = drawTube(R, 0.012); m.rotation.set(Math.PI / 2, rnd() * Math.PI * 2, 0); holder.add(m);
+  }
+  const LATS = [-55, -27, 0, 27, 55].map(d => d * Math.PI / 180);
+  LATS.forEach(la => {
+    const m = drawTube(R * Math.cos(la), 0.011); m.position.y = R * Math.sin(la); m.rotation.y = rnd() * Math.PI * 2; spin.add(m);
+  });
+  const pts = [];
+  LATS.forEach(la => { for (let j = 0; j < 12; j++) { const lo = j * Math.PI / 6; pts.push(new THREE.Vector3(R * Math.cos(la) * Math.cos(lo), R * Math.sin(la), R * Math.cos(la) * Math.sin(lo))); } });
+  pts.push(new THREE.Vector3(0, R, 0), new THREE.Vector3(0, -R, 0));
+  const nodeGeo = new THREE.SphereGeometry(0.034, 16, 12);
+  const nodes = pts.map(p => { const n = new THREE.Mesh(nodeGeo, nodeMat); n.position.copy(p).multiplyScalar(1.005); n.scale.setScalar(0.001); spin.add(n); return n; });
+  const chordPos = [];
+  for (let k = 0, tries = 0; k < 26 && tries < 2000; tries++) {
+    const a = pts[Math.floor(rnd() * pts.length)], b = pts[Math.floor(rnd() * pts.length)];
+    const d = a.distanceTo(b); if (d < 0.55 || d > 1.15) continue;
+    chordPos.push(a.x, a.y, a.z, b.x, b.y, b.z); k++;
+  }
+  const chordGeo = new THREE.BufferGeometry(); chordGeo.setAttribute('position', new THREE.Float32BufferAttribute(chordPos, 3));
+  const chordMat = new THREE.LineBasicMaterial({ color: 0xE8C84E, transparent: true, opacity: 0, depthWrite: false });
+  spin.add(new THREE.LineSegments(chordGeo, chordMat));
 
-    // Form handler — arma un WhatsApp con los datos y abre el chat de Hernán
-    function handleForm(e) {
-      e.preventDefault();
-      const v = id => (document.getElementById(id)?.value || '').trim();
-      const nombre = v('cf-nombre'), contacto = v('cf-contacto');
-      const interes = document.getElementById('cf-interes')?.value || '';
-      const mensaje = v('cf-mensaje');
-      const texto = 'Hola Hernán! Soy ' + nombre + '.\n' +
-        'Me interesa: ' + interes + '.\n' +
-        (mensaje ? 'Mensaje: ' + mensaje + '\n' : '') +
-        'Mi contacto: ' + contacto;
-      window.open('https://wa.me/5492996335329?text=' + encodeURIComponent(texto), '_blank');
-      const btn = e.target.querySelector('.btn-enviar');
-      btn.textContent = '✓ Abriendo WhatsApp…';
-      setTimeout(() => { btn.textContent = 'Enviar por WhatsApp →'; }, 3000);
-      return false;
+  /* La gota que lo empieza todo */
+  const drop = new THREE.Mesh(new THREE.SphereGeometry(0.075, 32, 24), nodeMat);
+  drop.position.set(0, 4.5, 0); logo.add(drop);
+
+  /* Polvo dorado flotando */
+  const N = MOBILE ? 140 : 280, dpos = new Float32Array(N * 3);
+  for (let i = 0; i < N; i++) { const r = 1.5 + rnd() * 4.5, a = rnd() * Math.PI * 2; dpos.set([Math.cos(a) * r, rnd() * 4 - 0.5, Math.sin(a) * r - 1], i * 3); }
+  const dotCv = document.createElement('canvas'); dotCv.width = dotCv.height = 64;
+  const g2 = dotCv.getContext('2d'); const grd = g2.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grd.addColorStop(0, 'rgba(255,255,255,1)'); grd.addColorStop(0.4, 'rgba(255,255,255,.35)'); grd.addColorStop(1, 'rgba(255,255,255,0)');
+  g2.fillStyle = grd; g2.fillRect(0, 0, 64, 64);
+  const dustGeo = new THREE.BufferGeometry(); dustGeo.setAttribute('position', new THREE.BufferAttribute(dpos, 3));
+  const dustMat = new THREE.PointsMaterial({ size: 0.05, map: new THREE.CanvasTexture(dotCv), color: 0xE8C84E, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending });
+  const dust = new THREE.Points(dustGeo, dustMat); scene.add(dust);
+
+  /* Resplandor suave (solo en lo que brilla: nodos, gota y reflejos del oro) */
+  const composer = new EffectComposer(renderer);
+  composer.addPass(new RenderPass(scene, camera));
+  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.55, 0.55, 0.85);
+  composer.addPass(bloom);
+  composer.addPass(new OutputPass());
+
+  function resize() {
+    const w = hero.clientWidth, h = hero.clientHeight, asp = w / h, portrait = asp < 0.9;
+    renderer.setSize(w, h, false); composer.setSize(w, h);
+    camera.aspect = asp; camera.fov = portrait ? 44 : 35;
+    target.y = portrait ? 0.35 : 0.55;
+    // el logo arriba y el nombre abajo: corro el encuadre sin cambiar la perspectiva
+    camera.setViewOffset(w, h, 0, h * (portrait ? 0.1 : 0.19), w, h);
+    logo.scale.setScalar(portrait ? Math.max(0.5, Math.min(1, asp * 1.35)) : Math.max(0.6, Math.min(0.84, asp * 0.6)));
+    // en el celular las ondas se acercan para que el libro y el globo ganen tamaño
+    ripples.scale.set(portrait ? 0.78 : 1, 1, portrait ? 0.78 : 1);
+  }
+  resize(); addEventListener('resize', resize);
+
+  /* Leyendas: qué significa cada parte */
+  let capTimer = 0;
+  function setCap(t, sub) {
+    cap.classList.remove('on'); clearTimeout(capTimer);
+    if (!t) return;
+    capTimer = setTimeout(() => { cap.innerHTML = `${t}<small>${sub}</small>`; cap.classList.add('on'); }, 220);
+  }
+
+  let idle = false;
+  function finish() {
+    setCap(''); copy.classList.add('show'); idle = true; btn.textContent = '↻ Ver de nuevo';
+  }
+
+  /* LA PELÍCULA: curvas de salida (nada lineal), un solo rebote suave en las hojas y en los nodos */
+  const E = 'expo.out';
+  const tl = gsap.timeline({ paused: true, defaults: { ease: E }, onComplete: finish });
+  // la gota cae
+  tl.fromTo(drop.position, { y: 4.5 }, { y: 0.02, duration: 0.8, ease: 'power2.in' }, 0)
+    .fromTo(drop.scale, { x: 1, y: 1, z: 1 }, { x: 1.7, y: 0.3, z: 1.7, duration: 0.12, ease: 'power2.out' }, 0.8)
+    .to(drop.scale, { x: 0.001, y: 0.001, z: 0.001, duration: 0.25, ease: 'power2.out' }, 0.92)
+    .fromTo(splash, { intensity: 0 }, { intensity: 7, duration: 0.1, ease: 'power2.out' }, 0.8)
+    .to(splash, { intensity: 0, duration: 1.0, ease: 'power2.out' }, 0.9)
+    // 1 · las ondas
+    .call(() => setCap('01 · La onda', 'Lo que hacés, se expande.'), null, 0.85)
+    .fromTo(rings.map(r => r.scale), { x: 0.25, z: 0.25 }, { x: 1, z: 1, duration: 1.7, stagger: 0.14 }, 0.8)
+    .fromTo(rings.map(r => r.material), { opacity: 0 }, { opacity: 1, duration: 0.6, stagger: 0.14 }, 0.8)
+    .fromTo(wave.scale, { x: 1.6, z: 1.6 }, { x: 3.7, z: 3.7, duration: 1.9, ease: 'power2.out' }, 0.8)
+    .fromTo(waveMat, { opacity: 0.85 }, { opacity: 0, duration: 1.9, ease: 'power2.out' }, 0.8)
+    .fromTo(dustMat, { opacity: 0 }, { opacity: 0.6, duration: 2.4, ease: 'power2.out' }, 0.9)
+    // 2 · el libro se abre
+    .call(() => setCap('02 · El libro', 'La conciencia que despierta.'), null, 1.95)
+    .fromTo(book.position, { y: -0.35 }, { y: 0.05, duration: 1.2 }, 1.5)
+    .fromTo(book.scale, { x: 0.7, y: 0.7, z: 0.7 }, { x: 1, y: 1, z: 1, duration: 1.2 }, 1.5)
+    .fromTo(sides[0].rotation, { z: CLOSED }, { z: 0, duration: 1.4, ease: 'back.out(1.15)' }, 1.6)
+    .fromTo(sides[1].rotation, { z: -CLOSED }, { z: 0, duration: 1.4, ease: 'back.out(1.15)' }, 1.6)
+    // 3 · la red: el globo se dibuja y se prenden los nodos
+    .call(() => setCap('03 · La red', 'Personas que crecen juntas.'), null, 3.15)
+    .fromTo(globe.position, { y: GY - 0.45 }, { y: GY, duration: 1.6 }, 2.6)
+    .fromTo(spin.rotation, { y: -1.2 }, { y: 0, duration: 2.6, ease: 'power3.out' }, 2.6)
+    .fromTo(glass, { opacity: 0 }, { opacity: 0.55, duration: 1.1, ease: 'power2.out' }, 2.7)
+    .fromTo(tubes.map(t => t.d), { p: 0 }, { p: 1, duration: 1.1, ease: 'power3.inOut', stagger: 0.06 }, 2.6)
+    .fromTo(nodes.map(n => n.scale), { x: 0.001, y: 0.001, z: 0.001 }, { x: 1, y: 1, z: 1, duration: 0.45, ease: 'back.out(1.7)', stagger: { each: 0.012, from: 'random' } }, 3.2)
+    .fromTo(chordMat, { opacity: 0 }, { opacity: 0.5, duration: 0.8, ease: 'power2.out' }, 3.5)
+    // la cámara se acerca durante toda la formación
+    .fromTo(camera.position, { x: camStart.x, y: camStart.y, z: camStart.z }, { x: camEnd.x, y: camEnd.y, z: camEnd.z, duration: 5.0, ease: 'power3.inOut' }, 0)
+    // 4 · brillo final: el logo está formado
+    .fromTo(sweep.position, { x: -4 }, { x: 4, duration: 1.4, ease: 'power2.inOut' }, 4.4)
+    .fromTo(sweep, { intensity: 0 }, { intensity: 7, duration: 0.5, ease: 'power2.out' }, 4.4)
+    .to(sweep, { intensity: 0, duration: 0.9, ease: 'power2.out' }, 4.9)
+    .fromTo(bloom, { strength: 0.55 }, { strength: 1.0, duration: 0.5, ease: 'power2.out' }, 4.4)
+    .to(bloom, { strength: 0.55, duration: 0.9, ease: 'power2.out' }, 4.9)
+    .call(() => { setCap(''); copy.classList.add('show'); }, null, 4.6);
+
+  btn.addEventListener('click', () => {
+    if (idle) { idle = false; copy.classList.remove('show'); btn.textContent = 'Saltar ›'; setCap(''); tl.restart(); }
+    else { tl.progress(1); finish(); }
+  });
+
+  /* Movimiento sutil del mouse (solo compus) */
+  const ptr = { x: 0, y: 0 }, cur = { x: 0, y: 0 };
+  if (matchMedia('(hover: hover)').matches) {
+    hero.addEventListener('pointermove', e => {
+      const r = hero.getBoundingClientRect();
+      ptr.x = (e.clientX - r.left) / r.width - 0.5; ptr.y = -((e.clientY - r.top) / r.height - 0.5);
+    });
+  }
+
+  /* Solo dibuja si el hero se ve (ahorra batería) */
+  let visible = true;
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(hero);
+
+  let last = performance.now(), t = 0;
+  function frame(now) {
+    requestAnimationFrame(frame);
+    if (!visible || document.hidden) { last = now; return; }
+    const dt = Math.min((now - last) / 1000, 0.05); last = now; t += dt;
+    if (idle && !REDUCE) {
+      spin.rotation.y += dt * 0.16;
+      globe.position.y = GY + Math.sin(t * 0.9) * 0.035;
+      const ph = (t % 3.6) / 3.6, e = 1 - Math.pow(1 - ph, 3);
+      wave.scale.set(1.7 + 1.9 * e, 1, 1.7 + 1.9 * e); waveMat.opacity = 0.5 * Math.pow(1 - ph, 1.6);
+      dust.rotation.y += dt * 0.015;
+      cur.x += (ptr.x - cur.x) * 0.04; cur.y += (ptr.y - cur.y) * 0.04;
+      camera.position.x = camEnd.x + cur.x * 0.7; camera.position.y = camEnd.y + cur.y * 0.35;
     }
-  </script>
+    for (const tb of tubes) { const c = Math.floor(tb.d.p * tb.total / 6) * 6; tb.m.geometry.setDrawRange(0, c); tb.m.visible = c > 0; }
+    camera.lookAt(target);
+    composer.render();
+  }
+  requestAnimationFrame(frame);
 
-  <!-- Reproductor CHARCO: la API de YouTube se carga ON-DEMAND al primer play (facade) + controles propios + click-guard -->
-  <script>
-    (function () {
-      var VIDEO_ID = 'nd31U1-Gi5s';
-      var shell, guard, bigPlay, playBtn, muteBtn, seek, fill, buffer, knob, timeEl;
-      var player, apiReady = false, apiRequested = false, started = false, pending = false, ready = false, dur = 0, raf = null, seeking = false;
-
-      function $(id) { return document.getElementById(id); }
-      function fmt(s) {
-        s = Math.max(0, Math.floor(s || 0));
-        var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
-        var mm = h > 0 ? String(m).padStart(2, '0') : String(m);
-        return (h > 0 ? h + ':' : '') + mm + ':' + String(sec).padStart(2, '0');
-      }
-      function setPlayIcon(playing) {
-        playBtn.querySelector('.cv-ic-play').style.display = playing ? 'none' : 'block';
-        playBtn.querySelector('.cv-ic-pause').style.display = playing ? 'block' : 'none';
-      }
-      function setMuteIcon(muted) {
-        muteBtn.querySelector('.cv-ic-vol').style.display = muted ? 'none' : 'block';
-        muteBtn.querySelector('.cv-ic-muted').style.display = muted ? 'block' : 'none';
-      }
-      function setProgress(p) { p = Math.min(1, Math.max(0, p)); fill.style.width = (p * 100) + '%'; knob.style.left = (p * 100) + '%'; }
-
-      // La API avisa cuando está lista, pero el iframe se crea recién al primer play (facade)
-      window.onYouTubeIframeAPIReady = function () { apiReady = true; if (pending) firstPlay(); };
-
-      // El script de la API NO se carga al inicio: se inyecta al primer play (ahorra el request en la carga inicial)
-      function loadYouTubeAPI() {
-        if (apiRequested) return; apiRequested = true;
-        var s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api';
-        document.head.appendChild(s);
-      }
-
-      function createPlayer() {
-        // Reemplaza #cv-player por el <iframe> nocookie, sin controles nativos, con autoplay
-        player = new YT.Player('cv-player', {
-          videoId: VIDEO_ID,
-          host: 'https://www.youtube-nocookie.com',
-          playerVars: { autoplay: 1, controls: 0, rel: 0, modestbranding: 1, iv_load_policy: 3, fs: 0, disablekb: 1, playsinline: 1, cc_load_policy: 0 },
-          events: { onReady: onReady, onStateChange: onState }
-        });
-      }
-      function firstPlay() {
-        if (started) return;
-        if (!apiReady) { pending = true; shell.classList.add('cv-loading'); loadYouTubeAPI(); return; }
-        started = true; pending = false;
-        shell.classList.remove('cv-idle'); shell.classList.add('cv-started', 'cv-loading');
-        createPlayer();
-      }
-      function toggle() {
-        if (!started) { firstPlay(); return; }
-        if (!ready) return;
-        (player.getPlayerState() === 1) ? player.pauseVideo() : player.playVideo();
-      }
-
-      function onReady() {
-        ready = true; dur = player.getDuration() || 0;
-        timeEl.textContent = '0:00 / ' + fmt(dur);
-        setMuteIcon(player.isMuted());
-        player.playVideo();
-      }
-      function onState(e) {
-        if (e.data === 1) { // playing
-          if (!dur) dur = player.getDuration() || 0;
-          shell.classList.remove('cv-idle', 'cv-paused', 'cv-loading'); shell.classList.add('cv-playing', 'cv-started');
-          setPlayIcon(true); startLoop();
-        } else if (e.data === 2) { // paused
-          shell.classList.remove('cv-playing', 'cv-loading'); shell.classList.add('cv-paused');
-          setPlayIcon(false); stopLoop();
-        } else if (e.data === 0) { // ended
-          shell.classList.remove('cv-playing', 'cv-loading'); shell.classList.add('cv-paused');
-          setPlayIcon(false); stopLoop(); setProgress(0);
-        }
-      }
-      function startLoop() {
-        stopLoop();
-        (function tick() {
-          if (ready && !seeking && dur) {
-            var cur = player.getCurrentTime() || 0;
-            setProgress(cur / dur);
-            timeEl.textContent = fmt(cur) + ' / ' + fmt(dur);
-            var b = player.getVideoLoadedFraction(); if (b) buffer.style.width = (b * 100) + '%';
-          }
-          raf = requestAnimationFrame(tick);
-        })();
-      }
-      function stopLoop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
-
-      function bind() {
-        shell = $('cvShell'); guard = $('cvGuard'); bigPlay = $('cvBigPlay');
-        playBtn = $('cvPlay'); muteBtn = $('cvMute'); seek = $('cvSeek');
-        fill = $('cvFill'); buffer = $('cvBuffer'); knob = $('cvKnob'); timeEl = $('cvTime');
-
-        // Clic en cualquier zona del video (salvo la barra) = play/pausa
-        guard.addEventListener('click', function (e) { if (e.target.closest('.cv-bar')) return; toggle(); });
-        bigPlay.addEventListener('click', function (e) { e.stopPropagation(); toggle(); });
-        playBtn.addEventListener('click', function (e) { e.stopPropagation(); toggle(); });
-        muteBtn.addEventListener('click', function (e) {
-          e.stopPropagation(); if (!ready) return;
-          if (player.isMuted()) { player.unMute(); setMuteIcon(false); } else { player.mute(); setMuteIcon(true); }
-        });
-
-        function seekTo(clientX) {
-          var r = seek.getBoundingClientRect();
-          var p = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
-          if (ready && dur) player.seekTo(p * dur, true);
-          setProgress(p);
-        }
-        seek.addEventListener('mousedown', function (e) { e.stopPropagation(); seeking = true; seekTo(e.clientX); });
-        window.addEventListener('mousemove', function (e) { if (seeking) seekTo(e.clientX); });
-        window.addEventListener('mouseup', function () { seeking = false; });
-        seek.addEventListener('touchstart', function (e) { e.stopPropagation(); seeking = true; seekTo(e.touches[0].clientX); }, { passive: true });
-        seek.addEventListener('touchmove', function (e) { if (seeking) seekTo(e.touches[0].clientX); }, { passive: true });
-        seek.addEventListener('touchend', function () { seeking = false; });
-      }
-
-      if (document.readyState !== 'loading') bind(); else document.addEventListener('DOMContentLoaded', bind);
-    })();
-  </script>
+  /* Arranque: con "reducir movimiento" o ?final va directo al logo formado; ?t=2.5 congela ese segundo (para revisar) */
+  if (REDUCE || Q.has('final')) { tl.progress(1); finish(); }
+  else if (Q.has('t')) { tl.seek(parseFloat(Q.get('t')) || 0); setCap(''); }
+  else setTimeout(() => tl.play(), 350);
+}
+</script>
 </body>
 </html>
