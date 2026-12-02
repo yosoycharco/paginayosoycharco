@@ -163,6 +163,17 @@ footer{position:relative}
 .faq summary::after{content:"+";margin-left:auto;color:var(--oro);font-size:1.3rem}
 .faq details[open] summary::after{content:"–"}
 .faq details p{padding:0 0 1rem;color:var(--marfil-soft)}
+/* Socios estratégicos (02/12: pedido de Hernán, con el «dale» de Ignacio) */
+.socios h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:.4rem 0 1rem}
+.socios .intro{max-width:56ch;color:var(--marfil-soft);margin-bottom:2rem}
+.socios-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.5rem}
+.socio{display:flex;flex-direction:column;gap:1rem;border:1px solid rgba(212,175,55,.35);border-radius:var(--radio);padding:1.6rem;background:rgba(255,255,255,.03);box-shadow:var(--sombra)}
+.socio-marca{height:150px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.socio-marca img{height:150px;width:auto}
+.socio-marca b{font-family:'Playfair Display',Georgia,serif;font-size:2rem;color:var(--verde-hondo)}
+.socio h3{font-size:1.4rem}
+.socio p{color:var(--marfil-soft)}
+.socio .botones{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:auto}
 </style>
 </head>
 <body>
@@ -175,6 +186,7 @@ footer{position:relative}
     <a href="#libros">Libros</a>
     <a href="#bienestar">Bienestar</a>
     <a href="#comunidad">Comunidad</a>
+    <a href="#socios">Socios</a>
     <a href="#sumate">Escribime</a>
   </div>
   <a href="#sumate" class="btn btn-oro" style="padding:.6rem 1.3rem">Quiero empezar</a>
@@ -286,6 +298,35 @@ footer{position:relative}
   </div>
 </section>
 
+<!-- SOCIOS ESTRATÉGICOS -->
+<section class="socios" id="socios">
+<div class="wrap">
+<div class="eyebrow">04 · Socios estratégicos</div>
+<h2>Gente con la que trabajo</h2>
+<p class="intro">Proyectos que conozco de cerca y recomiendo. Voy sumando de a uno, solo los que me interesa promover.</p>
+<div class="socios-grid">
+<article class="socio">
+<div class="socio-marca"><img src="/assets/socios/amauta-cloud.png" alt="Logo de AMAUTA Cloud" loading="lazy" decoding="async"></div>
+<h3>AMAUTA Cloud</h3>
+<p>IA para que el negocio no dependa de vos: páginas web, la lista de tus clientes y un WhatsApp que atiende. Soy revendedor de sus servicios y te acompaño.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://amauta.cloud/servicios?via=hernan" target="_blank" rel="noopener">Ver los servicios →</a>
+<a class="btn btn-ghost" href="https://wa.me/5492996335329?text=Hola%20Hern%C3%A1n%2C%20quiero%20saber%20de%20los%20servicios%20de%20AMAUTA%20Cloud" target="_blank" rel="noopener">Consultame</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca"><b>neuquen.uno</b></div>
+<h3>Neuquén Uno</h3>
+<p>Reúne las noticias de Neuquén, Vaca Muerta y la Patagonia de medios locales y regionales. Si querés publicitar tu negocio ahí, hablalo conmigo.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/5492996335329?text=Hola%20Hern%C3%A1n%2C%20quiero%20publicitar%20mi%20negocio%20en%20neuquen.uno" target="_blank" rel="noopener">Quiero publicitar →</a>
+<a class="btn btn-ghost" href="https://neuquen.uno" target="_blank" rel="noopener">Ver neuquen.uno</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+
 <!-- QUIÉN SOY -->
 <section class="quien">
   
@@ -337,10 +378,6 @@ footer{position:relative}
   </div>
 </section>
 
-<!-- BACK-OFFICE NOTE -->
-<div class="backoffice">
-  <span class="pill">🔒 En la versión final, cada contacto queda guardado y lo ves en tu panel, entrando con Google.</span>
-</div>
 
 <!-- FOOTER -->
 <!-- PREGUNTAS FRECUENTES (01/12: lo mismo que leen Google y las IA en los datos de arriba) -->
@@ -369,6 +406,7 @@ footer{position:relative}
       <a href="#libros">Charco Libros</a>
       <a href="#bienestar">Bienestar</a>
       <a href="#comunidad">Comunidad</a>
+      <a href="#socios">Socios estratégicos</a>
       <a href="#sumate">Escribime</a>
     </div>
     <div>
