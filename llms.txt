@@ -15,5 +15,13 @@
 - AMAUTA Cloud (Hernán es revendedor de sus servicios: páginas web, CRM y WhatsApp que atiende): https://amauta.cloud/servicios?via=hernan
 - Neuquén Uno (neuquen.uno): noticias de la provincia del Neuquén, Vaca Muerta incluida; publicidad para negocios, consultando a Hernán.
 
+## Mis recomendados (emprendedores y oficios de la zona)
+- Soltig Garage: soldaduras especiales (aluminio, bronce, fundición, TIG, acero inoxidable) en Andalhue, Plottier. https://www.instagram.com/soltig_garagesoldaduras
+- Artesanales Bea: mermeladas artesanales hechas en Plottier. WhatsApp: https://wa.me/5492994046924
+- Jaque del Limay: taller de ajedrez para niños y adultos desde 7 años, sábados de 15 a 17 hs en la Biblioteca Popular Carmen Mellado (Misiones 295, Plottier). Informes con Hernán.
+- Casa della Pasta y Anexos: casa de pastas en Plottier. https://www.instagram.com/casadellapasta
+- PBQ Servicios Mecánicos: mecánica general y ligera en Neuquén capital, más de 20 años. https://www.pbqserviciosmecanicos.com
+- Artesanos del Alimento: alimentos artesanales (hamburguesas vegetales, tofu, pan integral, fermentos, miel, girgolas, huevos); China Muerta y Feria Municipal de Plottier, sábados y domingos. Contacto: Víctor, https://wa.me/5492994292598
+
 ## Páginas
-- [Inicio](https://yosoycharco.com/): el ecosistema, Charco Libros, Hábitos y Bienestar, Comunidad, Socios estratégicos, preguntas frecuentes y formulario de contacto.
+- [Inicio](https://yosoycharco.com/): el ecosistema, Charco Libros, Hábitos y Bienestar, Comunidad, Socios estratégicos, Mis recomendados, preguntas frecuentes y formulario de contacto.
