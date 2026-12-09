@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis recomendados — Yo Soy C.H.A.R.C.O.</title>
+<meta name="description" content="Emprendedores y oficios de Plottier, Neuquén y General Roca que recomienda Hernán Venegas: soldaduras, mermeladas, ajedrez, pastas, mecánica, alimentos artesanales y tequeños.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://yosoycharco.com/recomendados/">
+<meta property="og:url" content="https://yosoycharco.com/recomendados/">
+<meta property="og:title" content="Mis recomendados — Yo Soy C.H.A.R.C.O.">
+<meta property="og:description" content="Gente de la zona que recomienda Hernán Venegas. Contactalos directo.">
+<meta property="og:image" content="https://yosoycharco.com/assets/hernan-perfil.jpg">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="icon" type="image/png" href="/assets/charco/isotipo-charco-web.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#0B3D2E; --verde2:#0e4d3a; --verde-hondo:#071e14;
+  --petroleo:#0F5C6E; --oro:#D4AF37; --oro-claro:#e8c84e;
+  --marfil:#F8F5EC; --marfil-soft:#e8e0cc;
+  --wa:#25D366;
+  --sombra:0 18px 50px rgba(0,0,0,.35);
+  --radio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section[id],header[id]{scroll-margin-top:96px}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--verde);color:var(--marfil);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.oro{color:var(--oro)}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);font-weight:700;margin-bottom:.8rem}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;padding:.95rem 1.7rem;border-radius:999px;cursor:pointer;border:none;transition:.25s transform,.25s box-shadow,.25s background}
+.btn:hover{transform:translateY(-2px)}
+.btn-oro{background:linear-gradient(135deg,var(--oro),var(--oro-claro));color:var(--verde-hondo);box-shadow:0 10px 30px rgba(212,175,55,.3)}
+.btn-ghost{background:transparent;border:1.5px solid rgba(248,245,236,.3);color:var(--marfil)}
+.btn-ghost:hover{border-color:var(--oro);color:var(--oro)}
+.btn-wa{background:var(--wa);color:#063a1b}
+
+/* ===== BANNER MAQUETA ===== */
+.flag{background:repeating-linear-gradient(45deg,#1b1b1b,#1b1b1b 14px,#222 14px,#222 28px);color:var(--oro-claro);text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.05em;padding:.55rem 1rem;position:sticky;top:0;z-index:999;border-bottom:1px solid rgba(212,175,55,.4)}
+
+/* ===== NAV ===== */
+.nav{position:sticky;top:34px;z-index:998;backdrop-filter:blur(12px);background:rgba(7,30,20,.72);border-bottom:1px solid rgba(212,175,55,.14)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.nav img{height:40px}
+.nav-links{display:flex;gap:1.6rem;font-size:.86rem;font-weight:600}
+.nav-links a{opacity:.82;transition:.2s}.nav-links a:hover{opacity:1;color:var(--oro)}
+@media(max-width:820px){.nav-links{display:none}}
+
+/* ===== HERO 3D: el logo se forma ===== */
+.hero3d{position:relative;height:calc(100svh - 98px);min-height:620px;overflow:hidden;background:#061a12}
+.hero3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-vignette{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(to top,rgba(3,12,8,.9) 0%,rgba(3,12,8,0) 38%),
+  radial-gradient(120% 90% at 50% 38%,transparent 48%,rgba(3,12,8,.75) 100%)}
+.hero-caption{position:absolute;left:0;right:0;bottom:clamp(4.5rem,15vh,8.5rem);text-align:center;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--oro);opacity:0;transform:translateY(10px);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1);pointer-events:none;padding:0 1rem}
+.hero-caption.on{opacity:1;transform:none}
+.hero-caption small{display:block;margin-top:.45rem;letter-spacing:.02em;text-transform:none;font-weight:500;font-size:clamp(1.05rem,2vw,1.35rem);color:var(--marfil);font-family:'Playfair Display',serif;font-style:italic}
+.hero-copy{position:absolute;left:0;right:0;bottom:clamp(1.4rem,5.5vh,3.4rem);text-align:center;padding:0 1rem;pointer-events:none}
+.hero-copy>*{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.hero-copy.show>*{opacity:1;transform:none;pointer-events:auto}
+.hero-copy.show>*:nth-child(2){transition-delay:.14s}
+.hero-copy.show>*:nth-child(3){transition-delay:.28s}
+.wordmark{margin:0;line-height:1;font-weight:400}
+.wordmark .ws{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:clamp(1.25rem,2.6vw,1.9rem);color:var(--marfil);margin-bottom:.15rem}
+.wordmark .wc{display:block;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(2.2rem,6vw,4.3rem);letter-spacing:.14em;padding-left:.14em;
+  background:linear-gradient(100deg,#9c7a22 0%,#D4AF37 32%,#fff3c4 50%,#D4AF37 68%,#9c7a22 100%);background-size:240% 100%;background-position:100% 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy.show .wc{animation:brillo 2s cubic-bezier(.16,1,.3,1) .25s both}
+@keyframes brillo{from{background-position:100% 0}to{background-position:0 0}}
+.hero-copy .tag{margin:.85rem auto 1.3rem;color:var(--marfil-soft);font-size:clamp(.98rem,1.6vw,1.12rem);max-width:40ch}
+.hero-cta{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.replay{position:absolute;right:1rem;bottom:1rem;background:rgba(7,30,20,.55);border:1px solid rgba(212,175,55,.3);color:var(--marfil-soft);font:600 .72rem Montserrat,sans-serif;letter-spacing:.04em;padding:.45rem .95rem;border-radius:999px;cursor:pointer;transition:border-color .2s,color .2s}
+.replay:hover{border-color:var(--oro);color:var(--oro)}
+.hero-fallback{display:none;position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:min(340px,72vw);border-radius:16px}
+.no-webgl .hero-fallback{display:block}.no-webgl .replay{display:none}
+@media(max-width:820px){.replay{bottom:auto;top:.8rem}}
+@media(prefers-reduced-motion:reduce){.hero-copy>*,.hero-caption{transition:none}.hero-copy.show .wc{animation:none;background-position:50% 0}}
+
+/* ===== ECOSISTEMA EN UNA MIRADA ===== */
+.mirada{background:var(--verde-hondo);text-align:center}
+.mirada h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.6rem}
+.mirada .sub{color:var(--marfil-soft);max-width:52ch;margin:0 auto 3rem}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;text-align:left}
+.door{background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid rgba(212,175,55,.18);border-radius:var(--radio);padding:1.8rem 1.6rem;transition:.3s;position:relative;overflow:hidden}
+.door:hover{transform:translateY(-6px);border-color:var(--oro);box-shadow:var(--sombra)}
+.door .num{font-family:'Playfair Display';font-size:2.4rem;color:rgba(212,175,55,.35);line-height:1}
+.door h3{font-size:1.35rem;margin:.6rem 0 .5rem;color:var(--oro)}
+.door p{font-size:.95rem;color:var(--marfil-soft)}
+.door .go{display:inline-block;margin-top:1rem;font-size:.82rem;font-weight:700;color:var(--oro);opacity:.9}
+@media(max-width:820px){.doors{grid-template-columns:1fr}}
+
+/* ===== ESPACIOS GUIADOS ===== */
+.espacio .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.espacio.rev .wrap{direction:rtl}.espacio.rev .wrap>*{direction:ltr}
+.espacio img{width:100%;border-radius:var(--radio);box-shadow:var(--sombra);aspect-ratio:4/3;object-fit:cover}
+.espacio h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:.4rem 0 1rem}
+.espacio p{color:var(--marfil-soft);margin-bottom:1rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.chip{font-size:.78rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;background:rgba(15,92,110,.25);border:1px solid rgba(15,92,110,.5);color:var(--marfil)}
+.espacio.alt{background:var(--verde2)}
+@media(max-width:820px){.espacio .wrap,.espacio.rev .wrap{grid-template-columns:1fr;direction:ltr}}
+
+/* aviso compliance bienestar */
+.nota-amway{font-size:.78rem;color:rgba(248,245,236,.6);border-left:2px solid rgba(212,175,55,.4);padding:.3rem 0 .3rem .8rem;margin-top:1rem;font-style:italic}
+
+/* ===== QUIÉN SOY ===== */
+.quien{background:var(--verde-hondo)}
+.quien .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
+.quien img{width:100%;max-width:340px;border-radius:var(--radio);box-shadow:var(--sombra)}
+.quien .sigla{margin:.4rem 0 .2rem;color:var(--marfil);opacity:.92;line-height:1.7}.quien .sigla b{color:var(--oro);font-weight:700}.quien .lema{font-style:italic;color:var(--marfil);opacity:.8;margin:0 0 .6rem}
+.quien blockquote{font-family:'Playfair Display';font-style:italic;font-size:1.3rem;color:var(--marfil);border:none;margin:1rem 0}
+@media(max-width:820px){.quien .wrap{grid-template-columns:1fr;text-align:center}.quien img{margin:0 auto}}
+
+/* ===== EMBUDO / FORM ===== */
+.embudo{background:
+  radial-gradient(700px 400px at 85% 10%,rgba(15,92,110,.3),transparent 60%),
+  linear-gradient(180deg,var(--verde2),var(--verde-hondo))}
+.embudo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.embudo h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:1rem}
+.embudo .steps{list-style:none;margin-top:1.4rem}
+.embudo .steps li{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:.9rem;font-size:.95rem;color:var(--marfil-soft)}
+.embudo .steps .dot{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(212,175,55,.15);border:1px solid var(--oro);color:var(--oro);font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.card-form{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.22);border-radius:var(--radio);padding:2rem;box-shadow:var(--sombra)}
+.card-form h3{color:var(--oro);font-size:1.4rem;margin-bottom:.3rem}
+.card-form .fine{font-size:.82rem;color:var(--marfil-soft);margin-bottom:1.3rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.8rem;font-weight:600;margin-bottom:.35rem;color:var(--marfil-soft)}
+.field input,.field select{width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(248,245,236,.2);background:rgba(7,30,20,.5);color:var(--marfil);font-family:inherit;font-size:.95rem}
+.field input:focus,.field select:focus{outline:none;border-color:var(--oro)}
+.card-form .btn{width:100%;justify-content:center;margin-top:.5rem}
+.ok-msg{display:none;text-align:center;padding:1rem;background:rgba(37,211,102,.12);border:1px solid var(--wa);border-radius:12px;color:#aef0c4;font-size:.9rem;margin-top:1rem}
+@media(max-width:820px){.embudo .wrap{grid-template-columns:1fr}}
+
+/* ===== FOOTER ===== */
+footer{background:var(--verde-hondo);border-top:1px solid rgba(212,175,55,.15);padding:3rem 0 2rem;font-size:.86rem}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer img{height:46px;margin-bottom:.8rem}
+footer h4{color:var(--oro);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.7rem}
+footer a{display:block;opacity:.8;margin-bottom:.4rem}footer a:hover{opacity:1;color:var(--oro)}
+.disclaimer{font-size:.74rem;color:rgba(248,245,236,.5);border-top:1px solid rgba(255,255,255,.08);padding-top:1.4rem;line-height:1.7}
+@media(max-width:820px){footer .grid{grid-template-columns:1fr}}
+
+/* panel back-office nota */
+.backoffice{text-align:center;background:var(--verde);padding:2.6rem 0}
+.backoffice .pill{display:inline-flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.25);padding:.7rem 1.3rem;border-radius:999px;color:var(--marfil-soft)}
+
+.parte{position:absolute;top:.9rem;left:.9rem;z-index:5;font:700 .7rem Montserrat,sans-serif;letter-spacing:.06em;color:#061a12;background:var(--oro);padding:.32rem .7rem;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35);pointer-events:none}
+footer{position:relative}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+/* Preguntas frecuentes (01/12: posicionamiento en Google y en IA) */
+.faq .wrap{max-width:780px}
+.faq details{border:1px solid rgba(212,175,55,.35);border-radius:var(--radio);padding:0 1.2rem;margin-top:.8rem;background:rgba(255,255,255,.03)}
+.faq summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:700;list-style:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--oro);font-size:1.3rem}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 1rem;color:var(--marfil-soft)}
+/* Socios estratégicos (02/12: pedido de Hernán, con el «dale» de Ignacio) */
+.socios h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:.4rem 0 1rem}
+.socios .intro{max-width:56ch;color:var(--marfil-soft);margin-bottom:2rem}
+.socios-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.5rem}
+.socio{display:flex;flex-direction:column;gap:1rem;border:1px solid rgba(212,175,55,.35);border-radius:var(--radio);padding:1.6rem;background:rgba(255,255,255,.03);box-shadow:var(--sombra)}
+.socio-marca{height:150px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.socio-marca img{height:150px;width:auto}
+.socio-marca b{font-family:'Playfair Display',Georgia,serif;font-size:2rem;color:var(--verde-hondo)}
+.socio-marca b.nuno{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:900;color:#171717;letter-spacing:0}
+.socio-marca b.nuno span{color:#d42f2f}
+.socio-marca b.soltig{font-family:Impact,'Arial Narrow',sans-serif;font-weight:900;letter-spacing:.01em;line-height:.92;text-align:center;font-size:2.9rem;color:#0b0b0b;-webkit-text-stroke:1.5px #d9c21f}
+.socio-marca:has(b.soltig){background:#0b0b0b;border:2px solid #d9a520}
+.socio-marca b.soltig span{display:block;color:#c8191c;-webkit-text-stroke:1px #d9c21f}
+.socio-marca b.soltig small{display:block;margin-top:.55rem;font-family:'Courier New',monospace;font-size:.95rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#d9c21f;-webkit-text-stroke:0}
+.socio-marca b.pbq{font-family:Impact,'Arial Narrow',sans-serif;font-style:italic;font-weight:900;font-size:2.4rem;letter-spacing:.06em;color:#fff}
+.socio-marca:has(b.pbq){background:linear-gradient(135deg,#1b3f7d,#3a6bb8)}
+.socio-marca.socio-foto img{width:100%;height:100%;object-fit:cover}
+.socio-marca.socio-logo{background:#f9efe6}
+.socio-marca.socio-logo img{width:100%;height:auto;max-height:150px;object-fit:contain}
+.socio-marca.socio-logo.madera{background:#4a2310}
+.socio h3{font-size:1.4rem}
+.socio p{color:var(--marfil-soft)}
+.socio .botones{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:auto}
+</style>
+<style>
+.sub-nav{position:sticky;top:0;z-index:998;backdrop-filter:blur(12px);background:rgba(7,30,20,.82);border-bottom:1px solid rgba(212,175,55,.14)}
+.sub-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.sub-nav img{height:40px}
+.volver{font-size:.88rem;font-weight:600;opacity:.85}.volver:hover{opacity:1;color:var(--oro)}
+.sub-pie{padding:2.2rem 0 3rem;border-top:1px solid rgba(212,175,55,.14);text-align:center;color:var(--marfil-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav class="sub-nav"><div class="wrap">
+  <a href="/"><img src="/assets/charco/logo-charco-web.webp" alt="Yo Soy Charco"></a>
+  <a class="volver" href="/">← Volver al inicio</a>
+</div></nav>
+<section class="socios recomendados" id="recomendados">
+<div class="wrap">
+<div class="eyebrow">Mis recomendados</div>
+<h1 style="font-size:clamp(1.9rem,4vw,2.8rem);margin:.4rem 0 1rem">Gente de la zona que recomiendo</h1>
+<p class="intro">Emprendedores y oficios de Plottier, Neuquén y General Roca que conozco y que están de acuerdo en aparecer acá. Contactalos directo.</p>
+<div class="socios-grid">
+<article class="socio">
+<div class="socio-marca"><b class="soltig">SOLTIG<span>GARAGE</span><small>Soldaduras especiales</small></b></div>
+<h3>Soltig Garage · Soldaduras especiales</h3>
+<p>Soldaduras especiales en aluminio, bronce, fundición, TIG y acero inoxidable. Están en Andalhue, Plottier (Neuquén).</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/542994131783?text=Hola%2C%20te%20escribo%20desde%20la%20p%C3%A1gina%20de%20Hern%C3%A1n%20(Yo%20Soy%20Charco)" target="_blank" rel="noopener">Escribirles por WhatsApp →</a>
+<a class="btn btn-ghost" href="https://www.instagram.com/soltig_garagesoldaduras" target="_blank" rel="noopener">Instagram</a>
+<a class="btn btn-ghost" href="https://www.facebook.com/share/1JqhXZEjRr/" target="_blank" rel="noopener">Facebook</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca socio-foto"><img src="/assets/recomendados/bea-mermeladas.jpg" alt="Mermeladas artesanales de Artesanales Bea, Plottier" loading="lazy" decoding="async" width="900" height="675"></div>
+<h3>Artesanales Bea · Mermeladas artesanales</h3>
+<p>Mermeladas artesanales hechas en Plottier, en sabores como higo, mora, arándano, frambuesa, cereza, frutilla y mosqueta.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/5492994046924?text=Hola%20Bea%2C%20te%20escribo%20desde%20la%20p%C3%A1gina%20de%20Hern%C3%A1n%20(Yo%20Soy%20Charco)" target="_blank" rel="noopener">Escribirle por WhatsApp →</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca socio-logo"><img src="/assets/recomendados/jaque-del-limay.jpg" alt="Logo de Jaque del Limay, taller de ajedrez de Plottier" loading="lazy" decoding="async" width="900" height="300"></div>
+<h3>Jaque del Limay · Taller de ajedrez</h3>
+<p>Taller de ajedrez para niños y adultos, desde los 7 años. Sábados de 15 a 17 hs en la Biblioteca Popular Carmen Mellado (Misiones 295, Plottier). Inscripciones e informes con Hernán.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/5492996335329?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20taller%20de%20ajedrez%20Jaque%20del%20Limay%20(vi%20la%20p%C3%A1gina%20Yo%20Soy%20Charco)" target="_blank" rel="noopener">Consultar por WhatsApp →</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca socio-foto"><img src="/assets/recomendados/casa-della-pasta.jpg" alt="Cartel de Casa della Pasta y Anexos, Plottier" loading="lazy" decoding="async" width="878" height="526"></div>
+<h3>Casa della Pasta y Anexos · Plottier</h3>
+<p>Casa de pastas de Plottier. Podés escribirles por WhatsApp o seguirlos en Instagram.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/5492995833764?text=Hola%2C%20te%20escribo%20desde%20la%20p%C3%A1gina%20de%20Hern%C3%A1n%20(Yo%20Soy%20Charco)" target="_blank" rel="noopener">Escribirles por WhatsApp →</a>
+<a class="btn btn-ghost" href="https://www.instagram.com/casadellapasta" target="_blank" rel="noopener">Instagram</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca"><b class="pbq">PBQ</b></div>
+<h3>PBQ Servicios Mecánicos · Neuquén capital</h3>
+<p>Mecánica general y ligera, con más de 20 años de trayectoria en Neuquén. Están en Neuquén capital.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://www.pbqserviciosmecanicos.com" target="_blank" rel="noopener">Ver su página →</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca socio-logo madera"><img src="/assets/recomendados/artesanos-del-alimento.jpg" alt="Cartel de Artesanos del Alimento, feria de Plottier" loading="lazy" decoding="async" width="900" height="205"></div>
+<h3>Artesanos del Alimento · Feria de Plottier</h3>
+<p>Hamburguesas de mijo, soja y lentejas, tofu, pan integral de maíz, chapatis rellenos, chucrut y kimchi, miel pura, girgolas y huevos caseros. Los encontrás en China Muerta y en la Feria Municipal de Plottier, sábados y domingos. Contacto: Víctor.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/5492994292598?text=Hola%20V%C3%ADctor%2C%20te%20escribo%20desde%20la%20p%C3%A1gina%20de%20Hern%C3%A1n%20(Yo%20Soy%20Charco)" target="_blank" rel="noopener">Escribirle a Víctor →</a>
+</div>
+</article>
+<article class="socio">
+<div class="socio-marca socio-foto"><img src="/assets/recomendados/teque-roca-tequenos.jpg" alt="Tequeños de Teque Roca con salsa" loading="lazy" decoding="async" width="323" height="159"></div>
+<h3>Teque Roca · General Roca (Río Negro)</h3>
+<p>Tequeños y hamburguesas: «Una caja nunca alcanza». Direcciones en General Roca: Av. Roca 1328 y 9 de Julio 571.</p>
+<div class="botones">
+<a class="btn btn-oro" href="https://wa.me/5492984137330?text=Hola%2C%20te%20escribo%20desde%20la%20p%C3%A1gina%20de%20Hern%C3%A1n%20(Yo%20Soy%20Charco)" target="_blank" rel="noopener">Pedir por WhatsApp →</a>
+<a class="btn btn-ghost" href="https://www.instagram.com/tequeroca_" target="_blank" rel="noopener">Instagram</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<div class="sub-pie"><div class="wrap">
+  <p>¿Tenés un negocio y querés que te recomiende? <a class="oro" href="https://wa.me/5492996335329?text=Hola%20Hern%C3%A1n%2C%20quiero%20que%20me%20recomiendes%20en%20tu%20p%C3%A1gina" target="_blank" rel="noopener">Escribime por WhatsApp</a>.</p>
+  <p style="margin-top:.6rem"><a href="/">Yo Soy C.H.A.R.C.O.</a> · Salud, mente y libertad para el líder moderno · Plottier, Neuquén</p>
+</div></div>
+</body>
+</html>
